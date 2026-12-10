@@ -1,0 +1,32 @@
+name: Build iPhone app (.ipa)
+on:
+  push:
+    branches: [main]
+    paths: ['ios/**', 'public/**', '.github/workflows/ios.yml']
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate Xcode project
+        run: cd ios && xcodegen generate
+      - name: Build (unsigned)
+        run: |
+          cd ios
+          xcodebuild -project Brainbox.xcodeproj -scheme Brainbox -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
+      - name: Package .ipa
+        run: |
+          cd ios
+          mkdir -p Payload
+          cp -R build/Build/Products/Release-iphoneos/Brainbox.app Payload/
+          zip -qry Brainbox.ipa Payload
+          ls -la Brainbox.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Brainbox-ipa
+          path: ios/Brainbox.ipa
