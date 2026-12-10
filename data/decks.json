@@ -1,0 +1,1435 @@
+[
+ {
+  "id": "maths-higher",
+  "subject": "Maths",
+  "boards": "all",
+  "name": "Maths: Higher formulas and facts",
+  "cards": [
+   {
+    "front": "Sine rule",
+    "back": "a ÷ sin A = b ÷ sin B = c ÷ sin C"
+   },
+   {
+    "front": "Cosine rule",
+    "back": "a² = b² + c² − 2bc cos A"
+   },
+   {
+    "front": "Area of a triangle using sine",
+    "back": "½ab sin C"
+   },
+   {
+    "front": "Volume of a sphere",
+    "back": "⁴⁄₃πr³"
+   },
+   {
+    "front": "Surface area of a sphere",
+    "back": "4πr²"
+   },
+   {
+    "front": "Volume of a cone",
+    "back": "⅓πr²h"
+   },
+   {
+    "front": "Volume of a pyramid",
+    "back": "⅓ × base area × height"
+   },
+   {
+    "front": "Compound interest",
+    "back": "P × (1 + r ÷ 100)ⁿ"
+   },
+   {
+    "front": "Angle in a semicircle",
+    "back": "90°"
+   },
+   {
+    "front": "Angle at the centre of a circle",
+    "back": "Twice the angle at the circumference from the same arc"
+   },
+   {
+    "front": "Opposite angles in a cyclic quadrilateral",
+    "back": "Add up to 180°"
+   },
+   {
+    "front": "Equation of a circle centred at the origin",
+    "back": "x² + y² = r²"
+   },
+   {
+    "front": "Exterior angles of any polygon add up to",
+    "back": "360°"
+   },
+   {
+    "front": "Gradients of perpendicular lines",
+    "back": "Multiply to give −1"
+   }
+  ]
+ },
+ {
+  "id": "eng-terms",
+  "subject": "English Language",
+  "boards": "all",
+  "name": "English: language and structure terms",
+  "cards": [
+   {
+    "front": "Simile",
+    "back": "A comparison using \"like\" or \"as\""
+   },
+   {
+    "front": "Metaphor",
+    "back": "Saying something is something else"
+   },
+   {
+    "front": "Personification",
+    "back": "Giving human qualities to something non-human"
+   },
+   {
+    "front": "Pathetic fallacy",
+    "back": "Weather or setting that mirrors a mood"
+   },
+   {
+    "front": "Juxtaposition",
+    "back": "Placing contrasting ideas side by side"
+   },
+   {
+    "front": "Foreshadowing",
+    "back": "Hinting at something that happens later"
+   },
+   {
+    "front": "Cyclical structure",
+    "back": "The ending returns to the beginning"
+   },
+   {
+    "front": "Sibilance",
+    "back": "Repeated \"s\" sounds"
+   },
+   {
+    "front": "Rhetorical question",
+    "back": "A question asked for effect, not for an answer"
+   },
+   {
+    "front": "Anaphora",
+    "back": "Repeating a word or phrase at the start of clauses or sentences"
+   },
+   {
+    "front": "Semantic field",
+    "back": "A group of words linked by one topic"
+   },
+   {
+    "front": "Shift in focus",
+    "back": "A structural change, e.g. from setting to a character"
+   }
+  ]
+ },
+ {
+  "id": "macbeth",
+  "subject": "English Literature",
+  "boards": "all",
+  "name": "Macbeth: plot and context",
+  "cards": [
+   {
+    "front": "Who appear in the opening scene?",
+    "back": "The three witches"
+   },
+   {
+    "front": "What do the witches predict for Macbeth?",
+    "back": "That he will be Thane of Cawdor and then king"
+   },
+   {
+    "front": "What do the witches predict for Banquo?",
+    "back": "His descendants will be kings, though he will not be"
+   },
+   {
+    "front": "Who says \"look like th’innocent flower, / But be the serpent under’t\"?",
+    "back": "Lady Macbeth, to Macbeth (Act 1 Scene 5)"
+   },
+   {
+    "front": "Which king does Macbeth murder?",
+    "back": "King Duncan, at Macbeth’s castle"
+   },
+   {
+    "front": "Whose ghost appears at the banquet?",
+    "back": "Banquo’s"
+   },
+   {
+    "front": "Whose family does Macbeth have killed?",
+    "back": "Macduff’s wife and children"
+   },
+   {
+    "front": "What does Lady Macbeth try to wash off while sleepwalking?",
+    "back": "Imagined blood: \"Out, damned spot!\""
+   },
+   {
+    "front": "Why can Macduff defeat Macbeth despite the prophecy?",
+    "back": "He was \"from his mother’s womb untimely ripp’d\", so not \"of woman born\""
+   },
+   {
+    "front": "Who becomes king at the end?",
+    "back": "Malcolm, Duncan’s son"
+   },
+   {
+    "front": "Which king was on the throne when Macbeth was first performed?",
+    "back": "James I, who wrote about witchcraft and claimed descent from Banquo"
+   },
+   {
+    "front": "Key themes",
+    "back": "Ambition, guilt, the supernatural, kingship and the natural order"
+   }
+  ]
+ },
+ {
+  "id": "carol",
+  "subject": "English Literature",
+  "boards": "all",
+  "name": "A Christmas Carol: plot and context",
+  "cards": [
+   {
+    "front": "When was A Christmas Carol published?",
+    "back": "1843"
+   },
+   {
+    "front": "Who visits Scrooge first?",
+    "back": "Jacob Marley’s ghost, his dead business partner"
+   },
+   {
+    "front": "Which three spirits follow?",
+    "back": "The Ghosts of Christmas Past, Present and Yet to Come"
+   },
+   {
+    "front": "Who is Scrooge’s clerk?",
+    "back": "Bob Cratchit"
+   },
+   {
+    "front": "Which Cratchit child is ill?",
+    "back": "Tiny Tim"
+   },
+   {
+    "front": "Who are the two children under the Ghost of Christmas Present’s robe?",
+    "back": "Ignorance and Want"
+   },
+   {
+    "front": "What does Scrooge ask the charity collectors in Stave 1?",
+    "back": "\"Are there no prisons?\" and \"the Union workhouses?\""
+   },
+   {
+    "front": "What does Scrooge see at the end of Stave 4?",
+    "back": "His own neglected grave"
+   },
+   {
+    "front": "Who is Fred?",
+    "back": "Scrooge’s cheerful nephew, who invites him to Christmas dinner"
+   },
+   {
+    "front": "What does Scrooge send the Cratchits?",
+    "back": "A prize turkey"
+   },
+   {
+    "front": "What was the 1834 Poor Law?",
+    "back": "A law making poor people enter workhouses to get help"
+   },
+   {
+    "front": "Dickens’s main message",
+    "back": "The rich have a social responsibility to help the poor"
+   }
+  ]
+ },
+ {
+  "id": "inspector",
+  "subject": "English Literature",
+  "boards": "all",
+  "name": "An Inspector Calls: plot and context",
+  "cards": [
+   {
+    "front": "Who wrote An Inspector Calls and when was it first performed?",
+    "back": "J.B. Priestley; first performed in 1945"
+   },
+   {
+    "front": "When and where is it set?",
+    "back": "1912, in Brumley, an industrial town in the Midlands"
+   },
+   {
+    "front": "Whose death does the Inspector investigate?",
+    "back": "Eva Smith, who also used the name Daisy Renton"
+   },
+   {
+    "front": "Why did Mr Birling sack Eva?",
+    "back": "She helped lead a strike for higher wages at his factory"
+   },
+   {
+    "front": "What did Sheila do?",
+    "back": "Got Eva sacked from Milwards shop out of jealousy"
+   },
+   {
+    "front": "How was Gerald involved?",
+    "back": "He had an affair with her as Daisy Renton, then ended it"
+   },
+   {
+    "front": "What did Mrs Birling do?",
+    "back": "Persuaded her charity committee to refuse Eva help"
+   },
+   {
+    "front": "How was Eric involved?",
+    "back": "He got her pregnant and gave her stolen money"
+   },
+   {
+    "front": "What is the Inspector’s name?",
+    "back": "Inspector Goole"
+   },
+   {
+    "front": "What happens at the very end?",
+    "back": "A phone call says a girl has died and an inspector is on his way"
+   },
+   {
+    "front": "Who changes and who does not?",
+    "back": "Sheila and Eric accept responsibility; Mr and Mrs Birling do not"
+   },
+   {
+    "front": "Priestley’s main message",
+    "back": "We are all responsible for each other (social responsibility)"
+   }
+  ]
+ },
+ {
+  "id": "jekyll",
+  "subject": "English Literature",
+  "boards": "all",
+  "name": "Jekyll and Hyde: plot and context",
+  "cards": [
+   {
+    "front": "When was Strange Case of Dr Jekyll and Mr Hyde published?",
+    "back": "1886"
+   },
+   {
+    "front": "Who wrote it?",
+    "back": "Robert Louis Stevenson"
+   },
+   {
+    "front": "Whose viewpoint do we mostly follow?",
+    "back": "Mr Utterson, a lawyer"
+   },
+   {
+    "front": "What is the first violent act by Hyde we hear about?",
+    "back": "Trampling a young girl"
+   },
+   {
+    "front": "Whom does Hyde murder?",
+    "back": "Sir Danvers Carew, an MP"
+   },
+   {
+    "front": "Who dies of shock after seeing Hyde transform?",
+    "back": "Dr Lanyon"
+   },
+   {
+    "front": "How does Jekyll become Hyde?",
+    "back": "By drinking a potion he made"
+   },
+   {
+    "front": "Why can Jekyll not change back at the end?",
+    "back": "New supplies of the salt do not work; the first batch was impure"
+   },
+   {
+    "front": "What is the final chapter?",
+    "back": "Henry Jekyll’s full statement of the case"
+   },
+   {
+    "front": "Key theme",
+    "back": "The duality of human nature: good and evil in one person"
+   },
+   {
+    "front": "Victorian context",
+    "back": "Respectability and hidden sin, plus worries raised by Darwin’s ideas on evolution"
+   }
+  ]
+ },
+ {
+  "id": "bio-infection",
+  "subject": "Biology",
+  "boards": "all",
+  "name": "Biology: infection and response",
+  "cards": [
+   {
+    "front": "Four types of pathogen",
+    "back": "Bacteria, viruses, fungi and protists"
+   },
+   {
+    "front": "How do bacteria make us ill?",
+    "back": "They reproduce rapidly and may release toxins"
+   },
+   {
+    "front": "How do viruses make us ill?",
+    "back": "They reproduce inside cells, damaging them"
+   },
+   {
+    "front": "Example of a viral disease",
+    "back": "Measles, HIV or tobacco mosaic virus"
+   },
+   {
+    "front": "Example of a bacterial disease",
+    "back": "Salmonella food poisoning or gonorrhoea"
+   },
+   {
+    "front": "What causes malaria?",
+    "back": "A protist, spread by mosquitoes"
+   },
+   {
+    "front": "Three things white blood cells do",
+    "back": "Engulf pathogens (phagocytosis), make antibodies, make antitoxins"
+   },
+   {
+    "front": "How do vaccines work?",
+    "back": "Dead or inactive pathogens trigger antibodies and memory cells"
+   },
+   {
+    "front": "Why can antibiotics not treat viral infections?",
+    "back": "Antibiotics kill bacteria; viruses live inside our cells"
+   },
+   {
+    "front": "Antibiotic resistance",
+    "back": "Bacteria evolve so an antibiotic no longer kills them, e.g. MRSA"
+   },
+   {
+    "front": "What do painkillers do?",
+    "back": "Relieve symptoms but do not kill pathogens"
+   },
+   {
+    "front": "Stages of testing a new drug",
+    "back": "Lab tests on cells, tissues and animals, then clinical trials on people"
+   }
+  ]
+ },
+ {
+  "id": "bio-aqa-rp",
+  "subject": "Biology",
+  "boards": [
+   "AQA"
+  ],
+  "name": "Biology: AQA required practicals",
+  "cards": [
+   {
+    "front": "RP1 Microscopy",
+    "back": "Observe, draw and label cells with a light microscope; calculate magnification"
+   },
+   {
+    "front": "RP2 Microbiology (Biology only)",
+    "back": "Effect of antiseptics or antibiotics on bacterial growth, using clear zones"
+   },
+   {
+    "front": "RP3 Osmosis",
+    "back": "Effect of salt or sugar solutions on the mass of plant tissue, e.g. potato"
+   },
+   {
+    "front": "RP4 Food tests",
+    "back": "Test for starch, sugars, protein and lipids"
+   },
+   {
+    "front": "RP5 Enzymes",
+    "back": "Effect of pH on the rate at which amylase breaks down starch"
+   },
+   {
+    "front": "RP6 Photosynthesis",
+    "back": "Effect of light intensity on the rate of photosynthesis, e.g. pondweed"
+   },
+   {
+    "front": "RP7 Reaction time",
+    "back": "Effect of a factor on human reaction time, e.g. ruler drop"
+   },
+   {
+    "front": "RP8 Plant responses (Biology only)",
+    "back": "Effect of light or gravity on the growth of seedlings"
+   },
+   {
+    "front": "RP9 Field investigations",
+    "back": "Quadrats and transects to measure population size and distribution"
+   },
+   {
+    "front": "RP10 Decay (Biology only)",
+    "back": "Effect of temperature on how fast milk decays, measured by pH change"
+   },
+   {
+    "front": "Food test results",
+    "back": "Iodine turns blue-black (starch); Benedict’s turns brick red when heated (sugar); Biuret turns purple (protein); Sudan III gives a red layer (lipid)"
+   }
+  ]
+ },
+ {
+  "id": "bio-edx-cp",
+  "subject": "Biology",
+  "boards": [
+   "Edexcel (Pearson)"
+  ],
+  "name": "Biology: Edexcel core practicals",
+  "cards": [
+   {
+    "front": "CP 1.6",
+    "back": "Look at specimens with a microscope: magnification and labelled drawings"
+   },
+   {
+    "front": "CP 1.10",
+    "back": "Effect of pH on enzyme activity"
+   },
+   {
+    "front": "CP 1.13B (Biology only)",
+    "back": "Food tests for starch, reducing sugars, proteins and fats"
+   },
+   {
+    "front": "CP 1.16",
+    "back": "Osmosis in potatoes"
+   },
+   {
+    "front": "CP 5.18B (Biology only)",
+    "back": "Effect of antiseptics, antibiotics or plant extracts on microbial cultures"
+   },
+   {
+    "front": "CP 6.5",
+    "back": "Effect of light intensity on the rate of photosynthesis"
+   },
+   {
+    "front": "CP 8.11",
+    "back": "Rate of respiration in living organisms"
+   },
+   {
+    "front": "CP 9.5",
+    "back": "Fieldwork using quadrats and belt transects"
+   }
+  ]
+ },
+ {
+  "id": "chem-quant",
+  "subject": "Chemistry",
+  "boards": "all",
+  "name": "Chemistry: amounts and rates",
+  "cards": [
+   {
+    "front": "Relative formula mass of CO₂",
+    "back": "44 (12 + 16 + 16)"
+   },
+   {
+    "front": "Moles from mass",
+    "back": "moles = mass ÷ Mr"
+   },
+   {
+    "front": "Avogadro constant",
+    "back": "6.02 × 10²³ per mole"
+   },
+   {
+    "front": "Concentration in g/dm³",
+    "back": "mass (g) ÷ volume (dm³)"
+   },
+   {
+    "front": "Convert cm³ to dm³",
+    "back": "Divide by 1000"
+   },
+   {
+    "front": "Conservation of mass",
+    "back": "Total mass of products equals total mass of reactants"
+   },
+   {
+    "front": "Mean rate of reaction",
+    "back": "Amount of reactant used or product made ÷ time"
+   },
+   {
+    "front": "Four factors that change rate",
+    "back": "Temperature, concentration (or pressure for gases), surface area, catalyst"
+   },
+   {
+    "front": "How does a catalyst work?",
+    "back": "Gives a different pathway with a lower activation energy"
+   },
+   {
+    "front": "Collision theory",
+    "back": "Particles must collide with at least the activation energy to react"
+   },
+   {
+    "front": "Why does heating speed up a reaction?",
+    "back": "Particles move faster, so collide more often and more have enough energy"
+   },
+   {
+    "front": "Percentage yield",
+    "back": "actual yield ÷ theoretical yield × 100"
+   }
+  ]
+ },
+ {
+  "id": "chem-aqa-rp",
+  "subject": "Chemistry",
+  "boards": [
+   "AQA"
+  ],
+  "name": "Chemistry: AQA required practicals",
+  "cards": [
+   {
+    "front": "RP1 Making salts",
+    "back": "Make a pure, dry soluble salt from an insoluble oxide or carbonate"
+   },
+   {
+    "front": "RP2 Neutralisation (Chemistry only)",
+    "back": "Titration to find the volumes of acid and alkali that react"
+   },
+   {
+    "front": "RP3 Electrolysis",
+    "back": "What forms at each electrode when aqueous solutions are electrolysed"
+   },
+   {
+    "front": "RP4 Temperature changes",
+    "back": "Temperature change in reactions like neutralisation or displacement"
+   },
+   {
+    "front": "RP5 Rates of reaction",
+    "back": "Effect of concentration on rate, by gas volume or a colour change"
+   },
+   {
+    "front": "RP6 Chromatography",
+    "back": "Separate coloured substances and calculate Rf values"
+   },
+   {
+    "front": "RP7 Identifying ions (Chemistry only)",
+    "back": "Flame tests, hydroxide precipitates, and tests for carbonate, halide and sulfate ions"
+   },
+   {
+    "front": "RP8 Water purification",
+    "back": "Test pH and dissolved solids, then purify by distillation"
+   },
+   {
+    "front": "Rf value",
+    "back": "distance moved by the substance ÷ distance moved by the solvent"
+   }
+  ]
+ },
+ {
+  "id": "phys-eq",
+  "subject": "Physics",
+  "boards": "all",
+  "name": "Physics: key equations",
+  "cards": [
+   {
+    "front": "Speed",
+    "back": "distance ÷ time"
+   },
+   {
+    "front": "Acceleration",
+    "back": "change in velocity ÷ time"
+   },
+   {
+    "front": "Resultant force",
+    "back": "mass × acceleration (F = ma)"
+   },
+   {
+    "front": "Weight",
+    "back": "mass × gravitational field strength (W = mg)"
+   },
+   {
+    "front": "Work done",
+    "back": "force × distance"
+   },
+   {
+    "front": "Kinetic energy",
+    "back": "½ × mass × speed²"
+   },
+   {
+    "front": "Gravitational potential energy",
+    "back": "mass × gravitational field strength × height"
+   },
+   {
+    "front": "Power",
+    "back": "energy transferred ÷ time"
+   },
+   {
+    "front": "Efficiency",
+    "back": "useful output ÷ total input (× 100 for a percentage)"
+   },
+   {
+    "front": "Charge",
+    "back": "current × time (Q = It)"
+   },
+   {
+    "front": "Potential difference",
+    "back": "current × resistance (V = IR)"
+   },
+   {
+    "front": "Electrical power",
+    "back": "current × potential difference (P = IV)"
+   },
+   {
+    "front": "Density",
+    "back": "mass ÷ volume"
+   },
+   {
+    "front": "Wave speed",
+    "back": "frequency × wavelength"
+   },
+   {
+    "front": "Momentum",
+    "back": "mass × velocity"
+   }
+  ]
+ },
+ {
+  "id": "phys-elec",
+  "subject": "Physics",
+  "boards": "all",
+  "name": "Physics: energy and electricity",
+  "cards": [
+   {
+    "front": "Unit of energy",
+    "back": "Joule (J)"
+   },
+   {
+    "front": "Unit of power",
+    "back": "Watt (W): 1 W is 1 J per second"
+   },
+   {
+    "front": "Current in a series circuit",
+    "back": "The same everywhere in the circuit"
+   },
+   {
+    "front": "Potential difference in parallel",
+    "back": "The same across each branch"
+   },
+   {
+    "front": "What happens to a filament lamp’s resistance as it heats up?",
+    "back": "It increases"
+   },
+   {
+    "front": "What does a diode do?",
+    "back": "Lets current flow in one direction only"
+   },
+   {
+    "front": "UK mains supply",
+    "back": "Alternating current at about 230 V and 50 Hz"
+   },
+   {
+    "front": "Earth wire",
+    "back": "Green and yellow; carries current away safely if there is a fault"
+   },
+   {
+    "front": "Live wire colour",
+    "back": "Brown"
+   },
+   {
+    "front": "Neutral wire colour",
+    "back": "Blue"
+   },
+   {
+    "front": "Renewable energy resources",
+    "back": "Wind, solar, hydroelectric, tidal, wave, geothermal and biofuel"
+   },
+   {
+    "front": "Non-renewable energy resources",
+    "back": "Coal, oil, gas and nuclear fuel"
+   }
+  ]
+ },
+ {
+  "id": "cs-data",
+  "subject": "Computer Science",
+  "boards": "all",
+  "name": "Computer Science: data representation",
+  "cards": [
+   {
+    "front": "Bits in a byte",
+    "back": "8"
+   },
+   {
+    "front": "Bits in a nibble",
+    "back": "4"
+   },
+   {
+    "front": "Kilobyte vs kibibyte",
+    "back": "Kilobyte = 1000 bytes; kibibyte = 1024 bytes. Check which your board uses"
+   },
+   {
+    "front": "Binary 1010 in denary",
+    "back": "10"
+   },
+   {
+    "front": "Denary 255 in hexadecimal",
+    "back": "FF"
+   },
+   {
+    "front": "Hex digit for 12",
+    "back": "C"
+   },
+   {
+    "front": "Largest number in 8 unsigned bits",
+    "back": "255"
+   },
+   {
+    "front": "ASCII vs Unicode",
+    "back": "ASCII uses 7 bits (128 characters); Unicode uses more bits to cover many languages and emoji"
+   },
+   {
+    "front": "Image file size (bits)",
+    "back": "width × height × colour depth"
+   },
+   {
+    "front": "Sound file size (bits)",
+    "back": "sample rate × bit depth × length in seconds"
+   },
+   {
+    "front": "Overflow",
+    "back": "When a result is too big for the bits available"
+   },
+   {
+    "front": "Logical shift left by one place",
+    "back": "Multiplies an unsigned binary number by 2"
+   }
+  ]
+ },
+ {
+  "id": "cs-net",
+  "subject": "Computer Science",
+  "boards": "all",
+  "name": "Computer Science: networks and security",
+  "cards": [
+   {
+    "front": "LAN vs WAN",
+    "back": "A LAN covers a small area; a WAN covers a large geographical area"
+   },
+   {
+    "front": "Star topology",
+    "back": "Every device connects to a central switch"
+   },
+   {
+    "front": "What does a router do?",
+    "back": "Forwards packets of data between networks"
+   },
+   {
+    "front": "What is a protocol?",
+    "back": "A set of rules for how data is sent"
+   },
+   {
+    "front": "HTTPS",
+    "back": "The secure, encrypted version of HTTP"
+   },
+   {
+    "front": "IP address vs MAC address",
+    "back": "IP identifies a device on a network and can change; MAC is a fixed hardware address"
+   },
+   {
+    "front": "Phishing",
+    "back": "Fake emails or sites that trick people into giving personal details"
+   },
+   {
+    "front": "SQL injection",
+    "back": "Typing malicious code into an input box to access a database"
+   },
+   {
+    "front": "Brute-force attack",
+    "back": "Trying many passwords until one works"
+   },
+   {
+    "front": "Firewall",
+    "back": "Monitors and blocks unauthorised network traffic"
+   },
+   {
+    "front": "Encryption",
+    "back": "Scrambles data so only someone with the key can read it"
+   },
+   {
+    "front": "Social engineering",
+    "back": "Manipulating people into giving away information"
+   }
+  ]
+ },
+ {
+  "id": "hist-germany",
+  "subject": "History",
+  "boards": "all",
+  "name": "History: Germany 1918–1939",
+  "cards": [
+   {
+    "front": "When was the Weimar Republic’s constitution agreed?",
+    "back": "1919, in the town of Weimar"
+   },
+   {
+    "front": "Article 48",
+    "back": "Let the president rule by decree in an emergency"
+   },
+   {
+    "front": "Treaty of Versailles terms for Germany",
+    "back": "War guilt, reparations, army limited to 100,000 men, loss of land"
+   },
+   {
+    "front": "Year of hyperinflation",
+    "back": "1923"
+   },
+   {
+    "front": "Munich Putsch",
+    "back": "Hitler’s failed attempt to seize power in Munich, November 1923"
+   },
+   {
+    "front": "Stresemann’s achievements",
+    "back": "Rentenmark, Dawes Plan (1924), Locarno (1925), joining the League of Nations (1926)"
+   },
+   {
+    "front": "Effect of the Wall Street Crash on Germany",
+    "back": "US loans recalled and mass unemployment"
+   },
+   {
+    "front": "When did Hitler become Chancellor?",
+    "back": "30 January 1933"
+   },
+   {
+    "front": "Reichstag Fire",
+    "back": "February 1933; blamed on a communist and used to restrict freedoms"
+   },
+   {
+    "front": "Enabling Act",
+    "back": "March 1933; let Hitler make laws without the Reichstag"
+   },
+   {
+    "front": "Night of the Long Knives",
+    "back": "June 1934; SA leaders including Röhm were killed"
+   },
+   {
+    "front": "Nuremberg Laws",
+    "back": "1935; took citizenship from Jewish people and banned marriages with non-Jews"
+   },
+   {
+    "front": "Kristallnacht",
+    "back": "November 1938; attacks on Jewish homes, shops and synagogues"
+   }
+  ]
+ },
+ {
+  "id": "hist-medicine",
+  "subject": "History",
+  "boards": [
+   "AQA",
+   "Edexcel (Pearson)"
+  ],
+  "name": "History: medicine through time",
+  "cards": [
+   {
+    "front": "The four humours",
+    "back": "Blood, phlegm, yellow bile and black bile (Hippocrates and Galen)"
+   },
+   {
+    "front": "When did the Black Death reach England?",
+    "back": "1348"
+   },
+   {
+    "front": "Andreas Vesalius",
+    "back": "His 1543 book corrected Galen’s mistakes about anatomy"
+   },
+   {
+    "front": "William Harvey",
+    "back": "Showed blood circulates, pumped by the heart (1628)"
+   },
+   {
+    "front": "Edward Jenner",
+    "back": "Smallpox vaccination using cowpox (1796)"
+   },
+   {
+    "front": "Louis Pasteur",
+    "back": "Germ theory (1861)"
+   },
+   {
+    "front": "Robert Koch",
+    "back": "Identified the bacteria behind specific diseases, e.g. TB (1882)"
+   },
+   {
+    "front": "John Snow",
+    "back": "Linked cholera to the Broad Street water pump (1854)"
+   },
+   {
+    "front": "Joseph Lister",
+    "back": "Antiseptic surgery using carbolic acid (1860s)"
+   },
+   {
+    "front": "James Simpson",
+    "back": "Chloroform as an anaesthetic (1847)"
+   },
+   {
+    "front": "Public Health Act 1875",
+    "back": "Made councils provide clean water and sewers"
+   },
+   {
+    "front": "Alexander Fleming",
+    "back": "Discovered penicillin (1928)"
+   },
+   {
+    "front": "Florey and Chain",
+    "back": "Developed penicillin for mass production (1940s)"
+   },
+   {
+    "front": "When was the NHS founded?",
+    "back": "1948"
+   }
+  ]
+ },
+ {
+  "id": "hist-eliz",
+  "subject": "History",
+  "boards": "all",
+  "name": "History: Elizabethan England",
+  "cards": [
+   {
+    "front": "Elizabeth I’s reign",
+    "back": "1558 to 1603"
+   },
+   {
+    "front": "Religious Settlement",
+    "back": "1559: the Act of Supremacy and the Act of Uniformity"
+   },
+   {
+    "front": "When did Mary, Queen of Scots flee to England?",
+    "back": "1568"
+   },
+   {
+    "front": "Revolt of the Northern Earls",
+    "back": "1569"
+   },
+   {
+    "front": "When did the Pope excommunicate Elizabeth?",
+    "back": "1570"
+   },
+   {
+    "front": "Babington Plot",
+    "back": "1586; led to Mary’s execution in 1587"
+   },
+   {
+    "front": "Spanish Armada",
+    "back": "1588"
+   },
+   {
+    "front": "Francis Drake",
+    "back": "Sailed around the world, 1577 to 1580"
+   },
+   {
+    "front": "Puritans",
+    "back": "Protestants who wanted simpler worship"
+   },
+   {
+    "front": "Recusants",
+    "back": "Catholics who refused to attend Church of England services"
+   },
+   {
+    "front": "Poor Law",
+    "back": "1601 Act for the Relief of the Poor"
+   }
+  ]
+ },
+ {
+  "id": "geo-tect",
+  "subject": "Geography",
+  "boards": "all",
+  "name": "Geography: tectonic hazards",
+  "cards": [
+   {
+    "front": "Constructive plate margin",
+    "back": "Plates move apart and magma rises, e.g. the Mid-Atlantic Ridge"
+   },
+   {
+    "front": "Destructive plate margin",
+    "back": "An oceanic plate sinks under a continental plate: explosive volcanoes and earthquakes"
+   },
+   {
+    "front": "Conservative plate margin",
+    "back": "Plates slide past each other: earthquakes but no volcanoes"
+   },
+   {
+    "front": "Why live near volcanoes?",
+    "back": "Fertile soil, geothermal energy, tourism and minerals"
+   },
+   {
+    "front": "Primary vs secondary effects",
+    "back": "Primary: direct damage. Secondary: later knock-on effects, e.g. fires or disease"
+   },
+   {
+    "front": "Ways to reduce the risk",
+    "back": "Monitoring, prediction, protection and planning"
+   },
+   {
+    "front": "Earthquake-resistant buildings",
+    "back": "Cross-bracing, rubber shock absorbers and counterweights"
+   },
+   {
+    "front": "Hotspot",
+    "back": "Volcanic activity away from plate margins, e.g. Hawaii"
+   },
+   {
+    "front": "Why are effects often worse in lower-income countries?",
+    "back": "Weaker buildings and fewer resources for emergency response"
+   }
+  ]
+ },
+ {
+  "id": "geo-rivcoast",
+  "subject": "Geography",
+  "boards": "all",
+  "name": "Geography: rivers and coasts",
+  "cards": [
+   {
+    "front": "Hydraulic action",
+    "back": "The force of water hitting the rock"
+   },
+   {
+    "front": "Abrasion",
+    "back": "Rocks carried by water scrape the bed and banks"
+   },
+   {
+    "front": "Attrition",
+    "back": "Rocks knock together and become smaller and rounder"
+   },
+   {
+    "front": "Solution",
+    "back": "Water dissolves some rocks, e.g. limestone"
+   },
+   {
+    "front": "Traction",
+    "back": "Large boulders rolled along the bed"
+   },
+   {
+    "front": "Saltation",
+    "back": "Small stones bounce along the bed"
+   },
+   {
+    "front": "How a waterfall forms",
+    "back": "Soft rock erodes under hard rock, an overhang collapses and the waterfall retreats, leaving a gorge"
+   },
+   {
+    "front": "Meander to oxbow lake",
+    "back": "Erosion narrows the neck, a flood cuts through, and deposition seals off the old loop"
+   },
+   {
+    "front": "Longshore drift",
+    "back": "Swash carries sediment up the beach at an angle; backwash drags it straight back down"
+   },
+   {
+    "front": "Hard engineering on coasts",
+    "back": "Sea walls, groynes, rock armour and gabions"
+   },
+   {
+    "front": "Soft engineering on coasts",
+    "back": "Beach nourishment, dune regeneration and managed retreat"
+   },
+   {
+    "front": "Spit",
+    "back": "A ridge of sand built by longshore drift where the coastline changes direction"
+   }
+  ]
+ },
+ {
+  "id": "rs-christ",
+  "subject": "Religious Studies",
+  "boards": "all",
+  "name": "RS: Christian beliefs and practices",
+  "cards": [
+   {
+    "front": "Trinity",
+    "back": "One God in three persons: Father, Son and Holy Spirit"
+   },
+   {
+    "front": "Incarnation",
+    "back": "God became human in Jesus"
+   },
+   {
+    "front": "Atonement",
+    "back": "Jesus’s death restores the relationship between God and humanity"
+   },
+   {
+    "front": "Resurrection",
+    "back": "Jesus rose from the dead on the third day"
+   },
+   {
+    "front": "Sacraments",
+    "back": "Rituals through which Christians believe they receive God’s grace, e.g. baptism and the Eucharist"
+   },
+   {
+    "front": "Eucharist",
+    "back": "Remembering the Last Supper with bread and wine"
+   },
+   {
+    "front": "Agape",
+    "back": "Selfless, unconditional love"
+   },
+   {
+    "front": "Places of Christian pilgrimage",
+    "back": "Lourdes, Walsingham, Iona and Jerusalem"
+   },
+   {
+    "front": "Catholic belief about the afterlife",
+    "back": "Heaven, hell and purgatory"
+   },
+   {
+    "front": "Problem of evil",
+    "back": "If God is all-loving and all-powerful, why does evil exist?"
+   }
+  ]
+ },
+ {
+  "id": "rs-islam",
+  "subject": "Religious Studies",
+  "boards": "all",
+  "name": "RS: Muslim beliefs and practices",
+  "cards": [
+   {
+    "front": "Tawhid",
+    "back": "Belief in the oneness of God (Allah)"
+   },
+   {
+    "front": "The Five Pillars (Sunni)",
+    "back": "Shahadah, salah, zakah, sawm and hajj"
+   },
+   {
+    "front": "Salah",
+    "back": "Prayer five times a day"
+   },
+   {
+    "front": "Zakah",
+    "back": "Giving 2.5% of savings to those in need"
+   },
+   {
+    "front": "Sawm",
+    "back": "Fasting during the month of Ramadan"
+   },
+   {
+    "front": "Hajj",
+    "back": "Pilgrimage to Makkah, at least once if able"
+   },
+   {
+    "front": "Holy book of Islam",
+    "back": "The Qur’an"
+   },
+   {
+    "front": "Final prophet in Islam",
+    "back": "Muhammad"
+   },
+   {
+    "front": "Akhirah",
+    "back": "Life after death"
+   },
+   {
+    "front": "Why did Sunni and Shi’a Muslims divide?",
+    "back": "Disagreement over who should lead after Muhammad"
+   },
+   {
+    "front": "Six articles of faith (Sunni)",
+    "back": "Tawhid, angels, holy books, prophets, the afterlife and predestination"
+   }
+  ]
+ },
+ {
+  "id": "fr-opinions",
+  "subject": "French",
+  "boards": "all",
+  "name": "French: opinions and time phrases",
+  "cards": [
+   {
+    "front": "à mon avis",
+    "back": "in my opinion"
+   },
+   {
+    "front": "je pense que",
+    "back": "I think that"
+   },
+   {
+    "front": "parce que",
+    "back": "because"
+   },
+   {
+    "front": "cependant",
+    "back": "however"
+   },
+   {
+    "front": "par contre",
+    "back": "on the other hand"
+   },
+   {
+    "front": "c’était",
+    "back": "it was"
+   },
+   {
+    "front": "je vais + infinitive",
+    "back": "I am going to… (near future)"
+   },
+   {
+    "front": "l’année dernière",
+    "back": "last year"
+   },
+   {
+    "front": "quand j’étais petit(e)",
+    "back": "when I was little"
+   },
+   {
+    "front": "si j’avais le choix",
+    "back": "if I had the choice"
+   },
+   {
+    "front": "il y avait",
+    "back": "there was / there were"
+   },
+   {
+    "front": "le week-end prochain",
+    "back": "next weekend"
+   }
+  ]
+ },
+ {
+  "id": "es-useful",
+  "subject": "Spanish",
+  "boards": "all",
+  "name": "Spanish: useful words and phrases",
+  "cards": [
+   {
+    "front": "sin embargo",
+    "back": "however"
+   },
+   {
+    "front": "además",
+    "back": "also, furthermore"
+   },
+   {
+    "front": "por eso",
+    "back": "that’s why, therefore"
+   },
+   {
+    "front": "me gustaría",
+    "back": "I would like"
+   },
+   {
+    "front": "hace buen tiempo",
+    "back": "the weather is nice"
+   },
+   {
+    "front": "el año pasado",
+    "back": "last year"
+   },
+   {
+    "front": "el fin de semana",
+    "back": "the weekend"
+   },
+   {
+    "front": "aburrido",
+    "back": "boring"
+   },
+   {
+    "front": "divertido",
+    "back": "fun"
+   },
+   {
+    "front": "tengo que",
+    "back": "I have to"
+   },
+   {
+    "front": "voy a + infinitive",
+    "back": "I am going to… (near future)"
+   },
+   {
+    "front": "ayer",
+    "back": "yesterday"
+   }
+  ]
+ },
+ {
+  "id": "de-useful",
+  "subject": "German",
+  "boards": "all",
+  "name": "German: useful words and phrases",
+  "cards": [
+   {
+    "front": "jedoch",
+    "back": "however"
+   },
+   {
+    "front": "außerdem",
+    "back": "also, furthermore"
+   },
+   {
+    "front": "deshalb",
+    "back": "therefore"
+   },
+   {
+    "front": "ich möchte",
+    "back": "I would like"
+   },
+   {
+    "front": "letztes Jahr",
+    "back": "last year"
+   },
+   {
+    "front": "das Wochenende",
+    "back": "the weekend"
+   },
+   {
+    "front": "langweilig",
+    "back": "boring"
+   },
+   {
+    "front": "lustig",
+    "back": "funny, fun"
+   },
+   {
+    "front": "ich muss",
+    "back": "I must, I have to"
+   },
+   {
+    "front": "ich werde + infinitive",
+    "back": "I will… (future)"
+   },
+   {
+    "front": "gestern",
+    "back": "yesterday"
+   },
+   {
+    "front": "weil",
+    "back": "because (sends the verb to the end)"
+   }
+  ]
+ },
+ {
+  "id": "bus-terms",
+  "subject": "Business",
+  "boards": "all",
+  "name": "Business: key terms and formulas",
+  "cards": [
+   {
+    "front": "Revenue",
+    "back": "price × quantity sold"
+   },
+   {
+    "front": "Total costs",
+    "back": "fixed costs + variable costs"
+   },
+   {
+    "front": "Profit",
+    "back": "revenue − total costs"
+   },
+   {
+    "front": "Break-even output",
+    "back": "fixed costs ÷ (selling price − variable cost per unit)"
+   },
+   {
+    "front": "Gross profit margin",
+    "back": "gross profit ÷ revenue × 100"
+   },
+   {
+    "front": "Net profit margin",
+    "back": "net profit ÷ revenue × 100"
+   },
+   {
+    "front": "Average rate of return",
+    "back": "average annual profit ÷ cost of investment × 100"
+   },
+   {
+    "front": "Stakeholder",
+    "back": "Anyone with an interest in a business"
+   },
+   {
+    "front": "Market segmentation",
+    "back": "Splitting a market into groups of similar customers"
+   },
+   {
+    "front": "Marketing mix (4 Ps)",
+    "back": "Product, price, place and promotion"
+   },
+   {
+    "front": "Limited liability",
+    "back": "Owners can only lose the money they invested"
+   },
+   {
+    "front": "Cash flow",
+    "back": "Money moving into and out of a business"
+   }
+  ]
+ }
+]

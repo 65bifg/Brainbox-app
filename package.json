@@ -1,0 +1,12 @@
+{
+  "name": "brainbox",
+  "version": "1.0.0",
+  "description": "Brainbox GCSE revision app with a JSON API for ready-made decks and exam question-type guides (AQA, Edexcel, OCR).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

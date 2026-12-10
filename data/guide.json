@@ -1,0 +1,1804 @@
+{
+ "subjectMap": {
+  "Maths": "Maths",
+  "English Language": "English Language",
+  "English Literature": "English Literature",
+  "Biology": "Science",
+  "Chemistry": "Science",
+  "Physics": "Science",
+  "Combined Science": "Science",
+  "Computer Science": "Computer Science",
+  "History": "History",
+  "Geography": "Geography",
+  "Religious Studies": "Religious Studies",
+  "French": "Languages",
+  "Spanish": "Languages",
+  "German": "Languages",
+  "Business": "Business"
+ },
+ "guide": {
+  "Maths": {
+   "AQA": {
+    "papers": "3 papers, 1h 30m and 80 marks each. Paper 1 is non-calculator; Papers 2 and 3 allow a calculator. Foundation (grades 1–5) or Higher (4–9).",
+    "common": [
+     {
+      "type": "Number: fractions, percentages, ratio",
+      "marks": "1–4",
+      "looksLike": "Work out a percentage change, share an amount in a ratio, or calculate with fractions.",
+      "tip": "Show every step. Method marks count even if the final answer slips."
+     },
+     {
+      "type": "Solve and rearrange",
+      "marks": "2–4",
+      "looksLike": "Solve linear or quadratic equations, or make a letter the subject of a formula.",
+      "tip": "Do the same to both sides and write each line under the last."
+     },
+     {
+      "type": "Area, volume and angles",
+      "marks": "2–5",
+      "looksLike": "Find missing angles with reasons, or areas and volumes of compound shapes.",
+      "tip": "For angles, give a reason for every step, e.g. \"angles on a straight line add to 180°\"."
+     },
+     {
+      "type": "Probability and statistics",
+      "marks": "2–4",
+      "looksLike": "Tree diagrams, averages from frequency tables, reading and drawing charts.",
+      "tip": "Check probabilities add up to 1 and say which average you used."
+     },
+     {
+      "type": "Multi-step problem solving",
+      "marks": "4–6",
+      "looksLike": "A real-life context, like a best buy or how many tins of paint, with no steps given.",
+      "tip": "Plan in words first, then finish with a sentence that answers the question."
+     },
+     {
+      "type": "\"Show that\" questions",
+      "marks": "2–4",
+      "looksLike": "You are given the answer and must show how to reach it.",
+      "tip": "Never just copy the answer. Your last line should match it exactly."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Algebraic proof",
+      "marks": "3–4",
+      "looksLike": "Prove a fact about odd, even or consecutive numbers.",
+      "tip": "Use 2n for even and 2n + 1 for odd, expand, then factorise to show the result."
+     },
+     {
+      "type": "Vector proof",
+      "marks": "4–5",
+      "looksLike": "Show that three points lie on a straight line or two lines are parallel.",
+      "tip": "Write each route in vectors and show one is a multiple of the other."
+     },
+     {
+      "type": "Iteration",
+      "marks": "3",
+      "looksLike": "Use a formula like xₙ₊₁ = … to find a solution to a set accuracy.",
+      "tip": "Use the ANS key on your calculator and write each value down."
+     },
+     {
+      "type": "Composite and inverse functions",
+      "marks": "2–3",
+      "looksLike": "Find fg(x) or f⁻¹(x).",
+      "tip": "For fg(x), apply g first. For an inverse, swap x and y, then rearrange."
+     },
+     {
+      "type": "Gradient and area under a curve",
+      "marks": "3–4",
+      "looksLike": "Draw a tangent to estimate a gradient, or estimate area with trapeziums, often on a speed–time graph.",
+      "tip": "Say what it means: the area under a speed–time graph is distance travelled."
+     },
+     {
+      "type": "Circle theorem proofs",
+      "marks": "4–5",
+      "looksLike": "Find angles giving reasons, or prove a theorem.",
+      "tip": "Write theorems in full, e.g. \"the angle at the centre is twice the angle at the circumference\"."
+     },
+     {
+      "type": "Bounds and error intervals",
+      "marks": "2–4",
+      "looksLike": "Find the upper or lower bound of a calculation.",
+      "tip": "For the largest value of a ÷ b, use the upper bound of a and the lower bound of b."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "3 papers, 1h 30m and 80 marks each. Paper 1 is non-calculator; Papers 2 and 3 allow a calculator. Foundation (grades 1–5) or Higher (4–9).",
+    "common": [
+     {
+      "type": "Number: fractions, percentages, ratio",
+      "marks": "1–4",
+      "looksLike": "Work out a percentage change, share an amount in a ratio, or calculate with fractions.",
+      "tip": "Show every step. Method marks count even if the final answer slips."
+     },
+     {
+      "type": "Solve and rearrange",
+      "marks": "2–4",
+      "looksLike": "Solve linear or quadratic equations, or make a letter the subject of a formula.",
+      "tip": "Do the same to both sides and write each line under the last."
+     },
+     {
+      "type": "Area, volume and angles",
+      "marks": "2–5",
+      "looksLike": "Find missing angles with reasons, or areas and volumes of compound shapes.",
+      "tip": "For angles, give a reason for every step, e.g. \"angles on a straight line add to 180°\"."
+     },
+     {
+      "type": "Probability and statistics",
+      "marks": "2–4",
+      "looksLike": "Tree diagrams, averages from frequency tables, reading and drawing charts.",
+      "tip": "Check probabilities add up to 1 and say which average you used."
+     },
+     {
+      "type": "Multi-step problem solving",
+      "marks": "4–6",
+      "looksLike": "A real-life context, like a best buy or how many tins of paint, with no steps given.",
+      "tip": "Plan in words first, then finish with a sentence that answers the question."
+     },
+     {
+      "type": "\"Show that\" questions",
+      "marks": "2–4",
+      "looksLike": "You are given the answer and must show how to reach it.",
+      "tip": "Never just copy the answer. Your last line should match it exactly."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Algebraic proof",
+      "marks": "3–4",
+      "looksLike": "Prove a fact about odd, even or consecutive numbers.",
+      "tip": "Use 2n for even and 2n + 1 for odd, expand, then factorise to show the result."
+     },
+     {
+      "type": "Vector proof",
+      "marks": "4–5",
+      "looksLike": "Show that three points lie on a straight line or two lines are parallel.",
+      "tip": "Write each route in vectors and show one is a multiple of the other."
+     },
+     {
+      "type": "Iteration",
+      "marks": "3",
+      "looksLike": "Use a formula like xₙ₊₁ = … to find a solution to a set accuracy.",
+      "tip": "Use the ANS key on your calculator and write each value down."
+     },
+     {
+      "type": "Composite and inverse functions",
+      "marks": "2–3",
+      "looksLike": "Find fg(x) or f⁻¹(x).",
+      "tip": "For fg(x), apply g first. For an inverse, swap x and y, then rearrange."
+     },
+     {
+      "type": "Gradient and area under a curve",
+      "marks": "3–4",
+      "looksLike": "Draw a tangent to estimate a gradient, or estimate area with trapeziums, often on a speed–time graph.",
+      "tip": "Say what it means: the area under a speed–time graph is distance travelled."
+     },
+     {
+      "type": "Circle theorem proofs",
+      "marks": "4–5",
+      "looksLike": "Find angles giving reasons, or prove a theorem.",
+      "tip": "Write theorems in full, e.g. \"the angle at the centre is twice the angle at the circumference\"."
+     },
+     {
+      "type": "Bounds and error intervals",
+      "marks": "2–4",
+      "looksLike": "Find the upper or lower bound of a calculation.",
+      "tip": "For the largest value of a ÷ b, use the upper bound of a and the lower bound of b."
+     }
+    ]
+   },
+   "OCR": {
+    "papers": "3 papers, 1h 30m and 100 marks each, so you need a quicker pace. The middle paper (Paper 2 Foundation, Paper 5 Higher) is non-calculator; the others allow a calculator.",
+    "common": [
+     {
+      "type": "Number: fractions, percentages, ratio",
+      "marks": "1–4",
+      "looksLike": "Work out a percentage change, share an amount in a ratio, or calculate with fractions.",
+      "tip": "Show every step. Method marks count even if the final answer slips."
+     },
+     {
+      "type": "Solve and rearrange",
+      "marks": "2–4",
+      "looksLike": "Solve linear or quadratic equations, or make a letter the subject of a formula.",
+      "tip": "Do the same to both sides and write each line under the last."
+     },
+     {
+      "type": "Area, volume and angles",
+      "marks": "2–5",
+      "looksLike": "Find missing angles with reasons, or areas and volumes of compound shapes.",
+      "tip": "For angles, give a reason for every step, e.g. \"angles on a straight line add to 180°\"."
+     },
+     {
+      "type": "Probability and statistics",
+      "marks": "2–4",
+      "looksLike": "Tree diagrams, averages from frequency tables, reading and drawing charts.",
+      "tip": "Check probabilities add up to 1 and say which average you used."
+     },
+     {
+      "type": "Multi-step problem solving",
+      "marks": "4–6",
+      "looksLike": "A real-life context, like a best buy or how many tins of paint, with no steps given.",
+      "tip": "Plan in words first, then finish with a sentence that answers the question."
+     },
+     {
+      "type": "\"Show that\" questions",
+      "marks": "2–4",
+      "looksLike": "You are given the answer and must show how to reach it.",
+      "tip": "Never just copy the answer. Your last line should match it exactly."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Algebraic proof",
+      "marks": "3–4",
+      "looksLike": "Prove a fact about odd, even or consecutive numbers.",
+      "tip": "Use 2n for even and 2n + 1 for odd, expand, then factorise to show the result."
+     },
+     {
+      "type": "Vector proof",
+      "marks": "4–5",
+      "looksLike": "Show that three points lie on a straight line or two lines are parallel.",
+      "tip": "Write each route in vectors and show one is a multiple of the other."
+     },
+     {
+      "type": "Iteration",
+      "marks": "3",
+      "looksLike": "Use a formula like xₙ₊₁ = … to find a solution to a set accuracy.",
+      "tip": "Use the ANS key on your calculator and write each value down."
+     },
+     {
+      "type": "Composite and inverse functions",
+      "marks": "2–3",
+      "looksLike": "Find fg(x) or f⁻¹(x).",
+      "tip": "For fg(x), apply g first. For an inverse, swap x and y, then rearrange."
+     },
+     {
+      "type": "Gradient and area under a curve",
+      "marks": "3–4",
+      "looksLike": "Draw a tangent to estimate a gradient, or estimate area with trapeziums, often on a speed–time graph.",
+      "tip": "Say what it means: the area under a speed–time graph is distance travelled."
+     },
+     {
+      "type": "Circle theorem proofs",
+      "marks": "4–5",
+      "looksLike": "Find angles giving reasons, or prove a theorem.",
+      "tip": "Write theorems in full, e.g. \"the angle at the centre is twice the angle at the circumference\"."
+     },
+     {
+      "type": "Bounds and error intervals",
+      "marks": "2–4",
+      "looksLike": "Find the upper or lower bound of a calculation.",
+      "tip": "For the largest value of a ÷ b, use the upper bound of a and the lower bound of b."
+     }
+    ]
+   }
+  },
+  "English Language": {
+   "AQA": {
+    "papers": "Paper 1 (Explorations in creative reading and writing) and Paper 2 (Writers’ viewpoints and perspectives): 1h 45m and 80 marks each. Section A is reading (40 marks) and Section B is writing (40 marks).",
+    "common": [
+     {
+      "type": "List four things (P1 Q1)",
+      "marks": "4",
+      "looksLike": "Pick out four facts from a set part of the text.",
+      "tip": "Only use the lines named. About 5 minutes."
+     },
+     {
+      "type": "True statements (P2 Q1)",
+      "marks": "4",
+      "looksLike": "Shade four true statements about a source.",
+      "tip": "Check each statement against the exact lines."
+     },
+     {
+      "type": "Language analysis (P1 Q2)",
+      "marks": "8",
+      "looksLike": "How does the writer use language to describe…?",
+      "tip": "Quote short phrases, name the technique and zoom in on single words."
+     },
+     {
+      "type": "Structure (P1 Q3)",
+      "marks": "8",
+      "looksLike": "How has the writer structured the text to interest you as a reader?",
+      "tip": "Track the focus from beginning to end and explain each shift."
+     },
+     {
+      "type": "Evaluate a statement (P1 Q4)",
+      "marks": "20",
+      "looksLike": "A student said… To what extent do you agree?",
+      "tip": "Give your view, back it with quotes and explain the methods behind it."
+     },
+     {
+      "type": "Creative writing (P1 Q5)",
+      "marks": "40",
+      "looksLike": "Write a description, often from a picture, or a story.",
+      "tip": "Plan for 5 minutes. Vary sentence openings and give it a clear shape."
+     },
+     {
+      "type": "Viewpoint writing (P2 Q5)",
+      "marks": "40",
+      "looksLike": "Write an article, letter or speech giving your view on a statement.",
+      "tip": "Match the form and audience, and build a reasoned argument."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Summary of differences (P2 Q2)",
+      "marks": "8",
+      "looksLike": "Summarise the differences between two people, places or experiences across both sources.",
+      "tip": "Make inferences about both texts. Focus on what, not on language."
+     },
+     {
+      "type": "Language in one source (P2 Q3)",
+      "marks": "12",
+      "looksLike": "How does the writer use language to… in one source, which may be from the 19th century.",
+      "tip": "Work out unfamiliar old words from context."
+     },
+     {
+      "type": "Compare perspectives (P2 Q4)",
+      "marks": "16",
+      "looksLike": "Compare how the two writers convey their different perspectives on…",
+      "tip": "Compare throughout with \"whereas\" and \"similarly\", covering views and methods."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "Paper 1 (Fiction and imaginative writing): 1h 45m, 64 marks. Paper 2 (Non-fiction and transactional writing): 2h 5m, 96 marks.",
+    "common": [
+     {
+      "type": "Short retrieval (P1 Q1–Q2)",
+      "marks": "1–2",
+      "looksLike": "Identify or give an example from a set group of lines.",
+      "tip": "Keep it short and stay in the lines given."
+     },
+     {
+      "type": "Language and structure (P1 Q3)",
+      "marks": "6",
+      "looksLike": "Analyse how the writer uses language and structure to…",
+      "tip": "Cover both language and structure with short quotes."
+     },
+     {
+      "type": "Evaluate (P1 Q4)",
+      "marks": "15",
+      "looksLike": "Evaluate how successfully the writer creates… in a section of the text.",
+      "tip": "Give a judgement early, then support it with methods and quotes."
+     },
+     {
+      "type": "Imaginative writing (P1 Q5 or Q6)",
+      "marks": "40",
+      "looksLike": "Write a story or description; one option usually has images.",
+      "tip": "Pick the option you can plan fastest and leave time to proofread."
+     },
+     {
+      "type": "Transactional writing (P2 Q8 or Q9)",
+      "marks": "40",
+      "looksLike": "Write a speech, article, letter or review for a set purpose.",
+      "tip": "Use the features of the form, e.g. a headline and subheadings for an article."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Non-fiction language and structure (P2 Q3 and Q6)",
+      "marks": "15 each",
+      "looksLike": "Analyse how the writer uses language and structure in each text.",
+      "tip": "Treat these as mini essays: they are worth a lot."
+     },
+     {
+      "type": "Synthesis (P2 Q7a)",
+      "marks": "6",
+      "looksLike": "Use both texts to explain what they have in common or how they differ.",
+      "tip": "It is about content, not methods. Pair points from both texts."
+     },
+     {
+      "type": "Compare ideas and perspectives (P2 Q7b)",
+      "marks": "14",
+      "looksLike": "Compare how the writers present ideas and perspectives about…",
+      "tip": "Compare methods as well as views, quoting from both."
+     }
+    ]
+   },
+   "OCR": {
+    "papers": "Component 01 (Communicating information and ideas, non-fiction) and Component 02 (Exploring effects and impact, fiction or literary non-fiction): 2h and 80 marks each, with 40 for reading and 40 for one writing task.",
+    "common": [
+     {
+      "type": "Short retrieval and explanation (Q1–Q2)",
+      "marks": "up to 6",
+      "looksLike": "Find information or explain an idea from a set part of a text.",
+      "tip": "Use the exact lines given and quote briefly."
+     },
+     {
+      "type": "Language and structure (Q3)",
+      "marks": "12",
+      "looksLike": "Explore how the writer uses language and structure to create an effect.",
+      "tip": "OCR marks language and structure together, so analyse both."
+     },
+     {
+      "type": "Compare or evaluate both texts (Q4)",
+      "marks": "18",
+      "looksLike": "Compare the two texts, or evaluate a statement about both.",
+      "tip": "Make a judgement and keep moving between the two texts."
+     },
+     {
+      "type": "Non-fiction writing (Component 01)",
+      "marks": "40",
+      "looksLike": "Write an article, speech, letter or blog for a clear purpose.",
+      "tip": "Answer one option only and match form, audience and purpose."
+     },
+     {
+      "type": "Creative writing (Component 02)",
+      "marks": "40",
+      "looksLike": "Write a story or description from a title, opening or image.",
+      "tip": "Decide your ending first so the piece has a shape."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Texts from different times",
+      "marks": "18",
+      "looksLike": "One text may be from the 19th century and the other modern.",
+      "tip": "Comment on how attitudes or contexts have changed."
+     }
+    ]
+   }
+  },
+  "English Literature": {
+   "AQA": {
+    "papers": "Paper 1 (Shakespeare and the 19th-century novel): 1h 45m, 64 marks. Paper 2 (Modern texts and poetry): 2h 15m, 96 marks. Closed book.",
+    "common": [
+     {
+      "type": "Shakespeare: extract to whole play",
+      "marks": "30 + 4 SPaG",
+      "looksLike": "Starting with this extract, explore how Shakespeare presents…",
+      "tip": "Spend about a third on the extract, then move across the play."
+     },
+     {
+      "type": "19th-century novel: extract to whole",
+      "marks": "30",
+      "looksLike": "Starting with this extract, explore how the writer presents…",
+      "tip": "Link the theme to context, e.g. Victorian poverty in A Christmas Carol."
+     },
+     {
+      "type": "Modern text essay",
+      "marks": "30 + 4 SPaG",
+      "looksLike": "Choose one of two essay questions on your modern play or novel. No extract.",
+      "tip": "Learn short quotes for each main character and theme."
+     },
+     {
+      "type": "Anthology poetry comparison",
+      "marks": "30",
+      "looksLike": "Compare how poets present… in a named poem and one other from your cluster.",
+      "tip": "Choose a second poem with a clear link and compare throughout."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Unseen poem",
+      "marks": "24",
+      "looksLike": "How does the poet present… in one poem you have not seen before?",
+      "tip": "Read it twice and focus on how it changes from start to end."
+     },
+     {
+      "type": "Compare two unseen poems",
+      "marks": "8",
+      "looksLike": "Compare the methods the poets use to present…",
+      "tip": "Only 8 marks: two or three focused comparisons of methods."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "Paper 1 (Shakespeare and post-1914 literature): 1h 45m, 80 marks. Paper 2 (19th-century novel and poetry since 1789): 2h 15m, 80 marks. Closed book.",
+    "common": [
+     {
+      "type": "Shakespeare extract (part a)",
+      "marks": "20",
+      "looksLike": "Explore how Shakespeare presents… in this extract.",
+      "tip": "Stay in the extract and analyse language closely."
+     },
+     {
+      "type": "Shakespeare: rest of the play (part b)",
+      "marks": "20",
+      "looksLike": "Explain the importance of… elsewhere in the play, with context.",
+      "tip": "Do not reuse the extract. Context marks matter here."
+     },
+     {
+      "type": "Post-1914 play or novel essay",
+      "marks": "32 + 8 SPaG",
+      "looksLike": "One essay from a choice of two on your modern text.",
+      "tip": "SPaG is worth 8 here, so save time to check your writing."
+     },
+     {
+      "type": "19th-century novel (parts a and b)",
+      "marks": "20 + 20",
+      "looksLike": "Part (a) analyses an extract; part (b) explores the theme elsewhere in the novel.",
+      "tip": "Part (b) needs context, so link to Victorian society."
+     },
+     {
+      "type": "Anthology poetry comparison",
+      "marks": "20",
+      "looksLike": "Compare a named poem with one other from your collection.",
+      "tip": "Pick a second poem you know well with a clear link."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Unseen poetry comparison",
+      "marks": "20",
+      "looksLike": "Compare two unseen poems on a shared theme.",
+      "tip": "Spend about 45 minutes and compare methods, not just meanings."
+     }
+    ]
+   },
+   "OCR": {
+    "papers": "Component 01 (Exploring modern and literary heritage texts) and Component 02 (Exploring poetry and Shakespeare): 2h and 80 marks each. Closed book.",
+    "common": [
+     {
+      "type": "Modern text vs unseen extract (01, part a)",
+      "marks": "20",
+      "looksLike": "Compare an extract from your modern text with an unseen extract of the same genre.",
+      "tip": "Find the link first, then compare methods both ways."
+     },
+     {
+      "type": "Modern text: related question (01, part b)",
+      "marks": "20",
+      "looksLike": "Explore a related theme or character elsewhere in your text.",
+      "tip": "Use other moments from the text, not the extract."
+     },
+     {
+      "type": "19th-century prose (01)",
+      "marks": "40",
+      "looksLike": "Choose an extract-based question or a discursive essay.",
+      "tip": "Pick the option where you know the most quotes."
+     },
+     {
+      "type": "Poetry: studied vs unseen poem (02, part a)",
+      "marks": "20",
+      "looksLike": "Compare a poem from your cluster with an unseen poem.",
+      "tip": "Give both poems equal time."
+     },
+     {
+      "type": "Poetry: one more poem (02, part b)",
+      "marks": "20",
+      "looksLike": "Explore the theme in one other poem from your cluster.",
+      "tip": "Choose a poem you can quote from memory."
+     },
+     {
+      "type": "Shakespeare (02)",
+      "marks": "40",
+      "looksLike": "Choose an extract-based question or a discursive essay.",
+      "tip": "Track how the character or theme develops across the play."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Discursive essay with no extract",
+      "marks": "40",
+      "looksLike": "A whole-text question with nothing printed to work from.",
+      "tip": "Learn quotes from the beginning, middle and end so you can range across the text."
+     }
+    ]
+   }
+  },
+  "Science": {
+   "AQA": {
+    "papers": "Separate sciences: two papers per science, 1h 45m and 100 marks each. Combined Science (Trilogy): six papers, 1h 15m and 70 marks each. Required practicals can be examined on any paper.",
+    "common": [
+     {
+      "type": "Recall and describe",
+      "marks": "1–3",
+      "looksLike": "Name, state or describe a structure, process or definition.",
+      "tip": "Use specification key words. One mark usually means one point."
+     },
+     {
+      "type": "Explain",
+      "marks": "2–4",
+      "looksLike": "Explain why something happens, e.g. why enzymes stop working at high temperatures.",
+      "tip": "Link ideas with \"because\" or \"so\". A list of facts rarely gets full marks."
+     },
+     {
+      "type": "Calculations",
+      "marks": "2–5",
+      "looksLike": "Use an equation, e.g. magnification, speed or moles. Physics often needs rearranging.",
+      "tip": "Write the equation, substitute, then give the units."
+     },
+     {
+      "type": "Graphs and data",
+      "marks": "2–4",
+      "looksLike": "Read a graph or table, describe a trend or calculate a mean.",
+      "tip": "Quote numbers with units when you describe a trend."
+     },
+     {
+      "type": "Practical method questions",
+      "marks": "2–6",
+      "looksLike": "Describe how to carry out a set practical, or name its variables.",
+      "tip": "Learn the independent, dependent and control variables for every practical."
+     },
+     {
+      "type": "6-mark extended response",
+      "marks": "6",
+      "looksLike": "A longer answer marked in levels, often a method or a process.",
+      "tip": "Plan four to six linked points and write them in a logical order."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Evaluate a method",
+      "marks": "3–6",
+      "looksLike": "Suggest improvements, or comment on how repeatable or valid the results are.",
+      "tip": "Ask: is it a fair test, were there repeats, is the range wide enough?"
+     },
+     {
+      "type": "Unfamiliar contexts",
+      "marks": "2–6",
+      "looksLike": "Apply what you know to a situation you have not studied.",
+      "tip": "Find the science idea hidden in the context, then answer as normal."
+     },
+     {
+      "type": "Synoptic links",
+      "marks": "4–6",
+      "looksLike": "Questions that join topics, e.g. respiration, exercise and heart rate.",
+      "tip": "Practise linking topics when you revise."
+     },
+     {
+      "type": "Uncertainty and anomalies",
+      "marks": "1–3",
+      "looksLike": "Spot an anomalous result or estimate uncertainty from repeat readings.",
+      "tip": "Uncertainty is about half the range of the repeat readings."
+     },
+     {
+      "type": "Draw or complete a diagram",
+      "marks": "1–3",
+      "looksLike": "Ray diagrams, circuits, dot-and-cross diagrams or Punnett squares.",
+      "tip": "Use a ruler and a sharp pencil."
+     },
+     {
+      "type": "Evaluate a technology",
+      "marks": "4–6",
+      "looksLike": "Weigh up something like genetic modification or nuclear power.",
+      "tip": "Give advantages and disadvantages, then a conclusion."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "Separate sciences: two papers per science, 1h 45m and 100 marks each. Combined Science: six papers, 1h 10m and 60 marks each. Core practicals can be examined on any paper.",
+    "common": [
+     {
+      "type": "Recall and describe",
+      "marks": "1–3",
+      "looksLike": "Name, state or describe a structure, process or definition.",
+      "tip": "Use specification key words. One mark usually means one point."
+     },
+     {
+      "type": "Explain",
+      "marks": "2–4",
+      "looksLike": "Explain why something happens, e.g. why enzymes stop working at high temperatures.",
+      "tip": "Link ideas with \"because\" or \"so\". A list of facts rarely gets full marks."
+     },
+     {
+      "type": "Calculations",
+      "marks": "2–5",
+      "looksLike": "Use an equation, e.g. magnification, speed or moles. Physics often needs rearranging.",
+      "tip": "Write the equation, substitute, then give the units."
+     },
+     {
+      "type": "Graphs and data",
+      "marks": "2–4",
+      "looksLike": "Read a graph or table, describe a trend or calculate a mean.",
+      "tip": "Quote numbers with units when you describe a trend."
+     },
+     {
+      "type": "Practical method questions",
+      "marks": "2–6",
+      "looksLike": "Describe how to carry out a set practical, or name its variables.",
+      "tip": "Learn the independent, dependent and control variables for every practical."
+     },
+     {
+      "type": "6-mark extended response",
+      "marks": "6",
+      "looksLike": "A longer answer marked in levels, often a method or a process.",
+      "tip": "Plan four to six linked points and write them in a logical order."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Evaluate a method",
+      "marks": "3–6",
+      "looksLike": "Suggest improvements, or comment on how repeatable or valid the results are.",
+      "tip": "Ask: is it a fair test, were there repeats, is the range wide enough?"
+     },
+     {
+      "type": "Unfamiliar contexts",
+      "marks": "2–6",
+      "looksLike": "Apply what you know to a situation you have not studied.",
+      "tip": "Find the science idea hidden in the context, then answer as normal."
+     },
+     {
+      "type": "Synoptic links",
+      "marks": "4–6",
+      "looksLike": "Questions that join topics, e.g. respiration, exercise and heart rate.",
+      "tip": "Practise linking topics when you revise."
+     },
+     {
+      "type": "Uncertainty and anomalies",
+      "marks": "1–3",
+      "looksLike": "Spot an anomalous result or estimate uncertainty from repeat readings.",
+      "tip": "Uncertainty is about half the range of the repeat readings."
+     },
+     {
+      "type": "Draw or complete a diagram",
+      "marks": "1–3",
+      "looksLike": "Ray diagrams, circuits, dot-and-cross diagrams or Punnett squares.",
+      "tip": "Use a ruler and a sharp pencil."
+     },
+     {
+      "type": "Evaluate a technology",
+      "marks": "4–6",
+      "looksLike": "Weigh up something like genetic modification or nuclear power.",
+      "tip": "Give advantages and disadvantages, then a conclusion."
+     }
+    ]
+   },
+   "OCR": {
+    "papers": "Gateway separate sciences: two papers per science, 1h 45m and 90 marks each, starting with 15 marks of multiple choice. Gateway Combined Science A: six papers, 1h 10m and 60 marks each. Practicals are grouped into Practical Activity Groups (PAGs).",
+    "common": [
+     {
+      "type": "Multiple choice (Section A)",
+      "marks": "1 each",
+      "looksLike": "Fifteen 1-mark questions at the start of each separate-science paper.",
+      "tip": "Spend no more than about 30 minutes. Work out the answer before reading the options."
+     },
+     {
+      "type": "Recall and describe",
+      "marks": "1–3",
+      "looksLike": "Name, state or describe a structure, process or definition.",
+      "tip": "Use specification key words. One mark usually means one point."
+     },
+     {
+      "type": "Explain",
+      "marks": "2–4",
+      "looksLike": "Explain why something happens, e.g. why enzymes stop working at high temperatures.",
+      "tip": "Link ideas with \"because\" or \"so\". A list of facts rarely gets full marks."
+     },
+     {
+      "type": "Calculations",
+      "marks": "2–5",
+      "looksLike": "Use an equation, e.g. magnification, speed or moles. Physics often needs rearranging.",
+      "tip": "Write the equation, substitute, then give the units."
+     },
+     {
+      "type": "Graphs and data",
+      "marks": "2–4",
+      "looksLike": "Read a graph or table, describe a trend or calculate a mean.",
+      "tip": "Quote numbers with units when you describe a trend."
+     },
+     {
+      "type": "Practical method questions",
+      "marks": "2–6",
+      "looksLike": "Describe how to carry out a set practical, or name its variables.",
+      "tip": "Learn the independent, dependent and control variables for every practical."
+     },
+     {
+      "type": "6-mark extended response",
+      "marks": "6",
+      "looksLike": "A longer answer marked in levels, often a method or a process.",
+      "tip": "Plan four to six linked points and write them in a logical order."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Evaluate a method",
+      "marks": "3–6",
+      "looksLike": "Suggest improvements, or comment on how repeatable or valid the results are.",
+      "tip": "Ask: is it a fair test, were there repeats, is the range wide enough?"
+     },
+     {
+      "type": "Unfamiliar contexts",
+      "marks": "2–6",
+      "looksLike": "Apply what you know to a situation you have not studied.",
+      "tip": "Find the science idea hidden in the context, then answer as normal."
+     },
+     {
+      "type": "Synoptic links",
+      "marks": "4–6",
+      "looksLike": "Questions that join topics, e.g. respiration, exercise and heart rate.",
+      "tip": "Practise linking topics when you revise."
+     },
+     {
+      "type": "Uncertainty and anomalies",
+      "marks": "1–3",
+      "looksLike": "Spot an anomalous result or estimate uncertainty from repeat readings.",
+      "tip": "Uncertainty is about half the range of the repeat readings."
+     },
+     {
+      "type": "Draw or complete a diagram",
+      "marks": "1–3",
+      "looksLike": "Ray diagrams, circuits, dot-and-cross diagrams or Punnett squares.",
+      "tip": "Use a ruler and a sharp pencil."
+     },
+     {
+      "type": "Evaluate a technology",
+      "marks": "4–6",
+      "looksLike": "Weigh up something like genetic modification or nuclear power.",
+      "tip": "Give advantages and disadvantages, then a conclusion."
+     }
+    ]
+   }
+  },
+  "Computer Science": {
+   "AQA": {
+    "papers": "Paper 1 (Computational thinking and programming skills): 2h, 90 marks, answered in C#, Python or VB.NET. Paper 2 (Computing concepts): 1h 45m, 90 marks.",
+    "common": [
+     {
+      "type": "Binary and hexadecimal",
+      "marks": "1–2",
+      "looksLike": "Convert between binary, denary and hex, or add binary numbers.",
+      "tip": "Write the place values (128, 64, 32…) above the digits every time."
+     },
+     {
+      "type": "Logic and truth tables",
+      "marks": "2–4",
+      "looksLike": "Complete a truth table or draw a circuit for AND, OR and NOT.",
+      "tip": "List inputs in binary order: 00, 01, 10, 11."
+     },
+     {
+      "type": "Trace tables",
+      "marks": "3–6",
+      "looksLike": "Follow an algorithm line by line and record each variable.",
+      "tip": "Add a new row only when a value changes."
+     },
+     {
+      "type": "Write an algorithm or program",
+      "marks": "4–8",
+      "looksLike": "Write code or pseudocode, e.g. to validate an input or total a list.",
+      "tip": "Use meaningful names, and indent loops and if-statements."
+     },
+     {
+      "type": "Searching and sorting",
+      "marks": "2–4",
+      "looksLike": "Show the steps of a binary search, bubble sort or merge sort.",
+      "tip": "Binary search only works on sorted data. Show each pass."
+     },
+     {
+      "type": "Networks and security",
+      "marks": "2–6",
+      "looksLike": "Explain protocols and topologies, or how to protect against threats such as phishing.",
+      "tip": "Name the threat, then give a specific way to prevent it."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "File size calculations",
+      "marks": "2–3",
+      "looksLike": "Sound: sample rate × bit depth × seconds. Images: width × height × colour depth.",
+      "tip": "Your answer is in bits; divide by 8 for bytes."
+     },
+     {
+      "type": "Ethical, legal and environmental impact",
+      "marks": "6–8",
+      "looksLike": "Discuss the effects of a technology, e.g. self-driving cars.",
+      "tip": "Cover ethics, law and the environment, with both sides."
+     },
+     {
+      "type": "SQL queries",
+      "marks": "2–4",
+      "looksLike": "Write SELECT … FROM … WHERE to pull data from a table.",
+      "tip": "Copy field and table names exactly as given."
+     },
+     {
+      "type": "Compression",
+      "marks": "2–4",
+      "looksLike": "Run-length encoding or Huffman coding, or the bits saved.",
+      "tip": "Count bits before and after to show the saving."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "Paper 1 (Principles of computer science): 1h 30m, 75 marks. Paper 2 (Application of computational thinking): 2h, 75 marks, on screen, writing and fixing Python code.",
+    "common": [
+     {
+      "type": "Binary and hexadecimal",
+      "marks": "1–2",
+      "looksLike": "Convert between binary, denary and hex, or add binary numbers.",
+      "tip": "Write the place values (128, 64, 32…) above the digits every time."
+     },
+     {
+      "type": "Logic and truth tables",
+      "marks": "2–4",
+      "looksLike": "Complete a truth table or draw a circuit for AND, OR and NOT.",
+      "tip": "List inputs in binary order: 00, 01, 10, 11."
+     },
+     {
+      "type": "Trace tables",
+      "marks": "3–6",
+      "looksLike": "Follow an algorithm line by line and record each variable.",
+      "tip": "Add a new row only when a value changes."
+     },
+     {
+      "type": "Write an algorithm or program",
+      "marks": "4–8",
+      "looksLike": "Write code or pseudocode, e.g. to validate an input or total a list.",
+      "tip": "Use meaningful names, and indent loops and if-statements."
+     },
+     {
+      "type": "Searching and sorting",
+      "marks": "2–4",
+      "looksLike": "Show the steps of a binary search, bubble sort or merge sort.",
+      "tip": "Binary search only works on sorted data. Show each pass."
+     },
+     {
+      "type": "Networks and security",
+      "marks": "2–6",
+      "looksLike": "Explain protocols and topologies, or how to protect against threats such as phishing.",
+      "tip": "Name the threat, then give a specific way to prevent it."
+     },
+     {
+      "type": "Complete or fix a program on screen (Paper 2)",
+      "marks": "varies",
+      "looksLike": "Fill in missing code, fix errors, or write a program in Python.",
+      "tip": "Run your code often and test it with normal, boundary and invalid data."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "File size calculations",
+      "marks": "2–3",
+      "looksLike": "Sound: sample rate × bit depth × seconds. Images: width × height × colour depth.",
+      "tip": "Your answer is in bits; divide by 8 for bytes."
+     },
+     {
+      "type": "Ethical, legal and environmental impact",
+      "marks": "6–8",
+      "looksLike": "Discuss the effects of a technology, e.g. self-driving cars.",
+      "tip": "Cover ethics, law and the environment, with both sides."
+     }
+    ]
+   },
+   "OCR": {
+    "papers": "Paper 1 (Computer systems) and Paper 2 (Computational thinking, algorithms and programming): 1h 30m and 80 marks each. Paper 2 Section B asks for code in OCR Exam Reference Language or a high-level language.",
+    "common": [
+     {
+      "type": "Binary and hexadecimal",
+      "marks": "1–2",
+      "looksLike": "Convert between binary, denary and hex, or add binary numbers.",
+      "tip": "Write the place values (128, 64, 32…) above the digits every time."
+     },
+     {
+      "type": "Logic and truth tables",
+      "marks": "2–4",
+      "looksLike": "Complete a truth table or draw a circuit for AND, OR and NOT.",
+      "tip": "List inputs in binary order: 00, 01, 10, 11."
+     },
+     {
+      "type": "Trace tables",
+      "marks": "3–6",
+      "looksLike": "Follow an algorithm line by line and record each variable.",
+      "tip": "Add a new row only when a value changes."
+     },
+     {
+      "type": "Write an algorithm or program",
+      "marks": "4–8",
+      "looksLike": "Write code or pseudocode, e.g. to validate an input or total a list.",
+      "tip": "Use meaningful names, and indent loops and if-statements."
+     },
+     {
+      "type": "Searching and sorting",
+      "marks": "2–4",
+      "looksLike": "Show the steps of a binary search, bubble sort or merge sort.",
+      "tip": "Binary search only works on sorted data. Show each pass."
+     },
+     {
+      "type": "Networks and security",
+      "marks": "2–6",
+      "looksLike": "Explain protocols and topologies, or how to protect against threats such as phishing.",
+      "tip": "Name the threat, then give a specific way to prevent it."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "File size calculations",
+      "marks": "2–3",
+      "looksLike": "Sound: sample rate × bit depth × seconds. Images: width × height × colour depth.",
+      "tip": "Your answer is in bits; divide by 8 for bytes."
+     },
+     {
+      "type": "Ethical, legal and environmental impact",
+      "marks": "6–8",
+      "looksLike": "Discuss the effects of a technology, e.g. self-driving cars.",
+      "tip": "Cover ethics, law and the environment, with both sides."
+     },
+     {
+      "type": "SQL queries",
+      "marks": "2–4",
+      "looksLike": "Write SELECT … FROM … WHERE to pull data from a table.",
+      "tip": "Copy field and table names exactly as given."
+     },
+     {
+      "type": "OCR Exam Reference Language",
+      "marks": "varies",
+      "looksLike": "Read or write code in OCR’s own pseudocode style.",
+      "tip": "Learn its keywords, e.g. for … next and while … endwhile."
+     }
+    ]
+   }
+  },
+  "History": {
+   "AQA": {
+    "papers": "Paper 1 (Understanding the modern world) and Paper 2 (Shaping the nation): 2h and 84 marks each, including 4 SPaG marks.",
+    "common": [
+     {
+      "type": "Describe two (period study)",
+      "marks": "4",
+      "looksLike": "Describe two problems or features of…",
+      "tip": "Two points, each with a supporting detail."
+     },
+     {
+      "type": "In what ways / explain significance / explain what was important",
+      "marks": "8",
+      "looksLike": "Explain a change, its effects or why it mattered.",
+      "tip": "Two developed paragraphs with precise facts."
+     },
+     {
+      "type": "Write an account",
+      "marks": "8",
+      "looksLike": "Write an account of how an event led to a crisis or change.",
+      "tip": "Tell it in order and link each step: \"this led to…\"."
+     },
+     {
+      "type": "How useful are Sources B and C",
+      "marks": "12",
+      "looksLike": "Judge two sources for an enquiry (wider world depth study).",
+      "tip": "Use content, provenance and your own knowledge for each source."
+     },
+     {
+      "type": "How far do you agree (wider world depth)",
+      "marks": "16 + 4 SPaG",
+      "looksLike": "Judge a statement about the conflict.",
+      "tip": "Argue both sides, then give a conclusion that weighs them."
+     },
+     {
+      "type": "Factors essay (thematic study)",
+      "marks": "16 + 4 SPaG",
+      "looksLike": "Has X been the main factor in…? Refer to X and other factors.",
+      "tip": "Use examples from across the whole time period."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Interpretations (period study)",
+      "marks": "4, 4 and 8",
+      "looksLike": "How do the interpretations differ, why might they differ, and which is more convincing?",
+      "tip": "Use the authors’ viewpoint and what they knew to explain the difference."
+     },
+     {
+      "type": "Which was more important (period study)",
+      "marks": "12",
+      "looksLike": "Two bullet points; explain which mattered more.",
+      "tip": "Explain both, then judge and say why."
+     },
+     {
+      "type": "Source inference with knowledge",
+      "marks": "4",
+      "looksLike": "How do you know? Use Source A and your contextual knowledge.",
+      "tip": "Pick a detail in the source and link it to a fact you know."
+     },
+     {
+      "type": "Explain two similarities (thematic study)",
+      "marks": "8",
+      "looksLike": "Explain two ways in which X and Y were similar.",
+      "tip": "Each paragraph needs evidence from both periods."
+     },
+     {
+      "type": "How useful is Source A (thematic study)",
+      "marks": "8",
+      "looksLike": "Judge a single source for an enquiry.",
+      "tip": "Comment on provenance, not just content."
+     },
+     {
+      "type": "How convincing is Interpretation A (British depth)",
+      "marks": "8",
+      "looksLike": "Test an interpretation against your knowledge.",
+      "tip": "Agree and challenge with specific facts."
+     },
+     {
+      "type": "Historic environment (British depth)",
+      "marks": "16",
+      "looksLike": "How far does a study of the named site support this statement?",
+      "tip": "Use detailed knowledge of the site. No SPaG marks here."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "Paper 1 (Thematic study and historic environment): 1h 20m. Paper 2 (Period study and British depth study): 1h 50m. Paper 3 (Modern depth study): 1h 30m. Updated from summer 2025: some 4-mark and 8-mark questions are now split into two parts.",
+    "common": [
+     {
+      "type": "Describe one feature",
+      "marks": "2 each",
+      "looksLike": "Two separate 2-mark parts, each asking for one feature.",
+      "tip": "Give the feature plus one supporting detail."
+     },
+     {
+      "type": "Explain why",
+      "marks": "12",
+      "looksLike": "Explain why… with two stimulus points.",
+      "tip": "Use the stimulus points and add an idea of your own."
+     },
+     {
+      "type": "How far do you agree",
+      "marks": "16 (+4 SPaG on Paper 1)",
+      "looksLike": "A statement with two stimulus points.",
+      "tip": "Write both sides, then a judgement that weighs them."
+     },
+     {
+      "type": "How useful are Sources A and B",
+      "marks": "8",
+      "looksLike": "On Paper 1 (historic environment) and Paper 3.",
+      "tip": "Use content, nature, origin and purpose for each source."
+     },
+     {
+      "type": "Explain one consequence (period study)",
+      "marks": "4 each",
+      "looksLike": "Two separate 4-mark parts, each asking for one consequence.",
+      "tip": "Name the consequence and explain how it followed."
+     },
+     {
+      "type": "Narrative account (period study)",
+      "marks": "8",
+      "looksLike": "Write a narrative account analysing… with two stimulus points.",
+      "tip": "Put events in order and explain the links between them."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Follow up a source",
+      "marks": "4",
+      "looksLike": "How could you follow up Source A? Fill in a table: detail, question, type of source, how it helps.",
+      "tip": "Choose a realistic source, e.g. newspapers or government records."
+     },
+     {
+      "type": "Explain one similarity or difference",
+      "marks": "4",
+      "looksLike": "Explain one way in which X was similar to (or different from) Y.",
+      "tip": "Give evidence from both periods."
+     },
+     {
+      "type": "The importance of… (period study)",
+      "marks": "16",
+      "looksLike": "Explain two of three options about the importance of an event.",
+      "tip": "Show how the event shaped what happened next."
+     },
+     {
+      "type": "Infer two things from Source A",
+      "marks": "4",
+      "looksLike": "Give two inferences with supporting details.",
+      "tip": "An inference is a judgement, not a quote or description."
+     },
+     {
+      "type": "Main difference between interpretations",
+      "marks": "4",
+      "looksLike": "What is the main difference between the views?",
+      "tip": "Summarise each overall view, not small details."
+     },
+     {
+      "type": "Why the interpretations differ",
+      "marks": "4",
+      "looksLike": "Suggest one reason why Interpretations 1 and 2 give different views.",
+      "tip": "Use the sources provided or each interpretation’s focus."
+     },
+     {
+      "type": "How far do you agree with Interpretation 2",
+      "marks": "16 + 4 SPaG",
+      "looksLike": "The biggest question on Paper 3.",
+      "tip": "Stay focused on the interpretations, not just your own view."
+     }
+    ]
+   },
+   "OCR": {
+    "papers": "OCR History B (Schools History Project). Paper 1 (thematic study and British depth study) and Paper 3 (period study and world depth study): 1h 45m and 80 marks each. Paper 2 (History Around Us, a site study): 1h, 40 marks plus 10 SPaG.",
+    "common": [
+     {
+      "type": "Short recall",
+      "marks": "3",
+      "looksLike": "Three 1-mark parts: name, identify or give one example.",
+      "tip": "Short answers are fine."
+     },
+     {
+      "type": "Organised summary",
+      "marks": "9",
+      "looksLike": "Write a clear and organised summary that analyses… with examples.",
+      "tip": "Group your examples around one idea, such as change or causes."
+     },
+     {
+      "type": "Explain",
+      "marks": "10",
+      "looksLike": "Explain the impact or experience of… with examples.",
+      "tip": "Two or three explained points with precise detail."
+     },
+     {
+      "type": "How far do you agree (choice of two)",
+      "marks": "18",
+      "looksLike": "A statement about the thematic or period study.",
+      "tip": "Argue both sides and reach a clear judgement."
+     },
+     {
+      "type": "Depth study essay (choice of two)",
+      "marks": "18–20",
+      "looksLike": "How far do you agree with a statement or a historian’s view?",
+      "tip": "Weigh the evidence and conclude clearly."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Identify and explain from an interpretation",
+      "marks": "3",
+      "looksLike": "Using Interpretation A, identify one way the historian argues…",
+      "tip": "Quote it, then explain it."
+     },
+     {
+      "type": "Further research",
+      "marks": "5",
+      "looksLike": "Choose one aspect of Interpretation A to research and explain how it would help.",
+      "tip": "Say what you would research, which sources and what it would show."
+     },
+     {
+      "type": "How far do interpretations differ",
+      "marks": "12",
+      "looksLike": "How far do Interpretations B and C differ, and what might explain it?",
+      "tip": "Compare their arguments, then explain the differences."
+     },
+     {
+      "type": "Source questions (world depth study)",
+      "marks": "7–15",
+      "looksLike": "What a source tells us, or how useful several sources are.",
+      "tip": "Combine the source content with your own knowledge."
+     },
+     {
+      "type": "History Around Us",
+      "marks": "20 each",
+      "looksLike": "Explain or judge how the site shows its history.",
+      "tip": "Use physical features of the site as evidence."
+     }
+    ]
+   }
+  },
+  "Geography": {
+   "AQA": {
+    "papers": "Paper 1 (Living with the physical environment) and Paper 2 (Challenges in the human environment): 1h 30m and 88 marks each, including 3 SPaG. Paper 3 (Geographical applications): 1h 15m, 76 marks, with a pre-release resource booklet and fieldwork questions.",
+    "common": [
+     {
+      "type": "Multiple choice and short answers",
+      "marks": "1–2",
+      "looksLike": "Identify, define or label from a figure.",
+      "tip": "Use the figure and quote figures with units."
+     },
+     {
+      "type": "Describe a figure",
+      "marks": "2–4",
+      "looksLike": "Describe the pattern on a map, graph or photo.",
+      "tip": "General pattern, then data, then any exception."
+     },
+     {
+      "type": "Explain a process",
+      "marks": "4–6",
+      "looksLike": "Explain how a landform forms or why an effect happens.",
+      "tip": "Go step by step with key terms."
+     },
+     {
+      "type": "Case study evaluation",
+      "marks": "9 (+3 SPaG on some)",
+      "looksLike": "Assess, evaluate or \"to what extent\" using a named example.",
+      "tip": "Use place-specific facts, weigh both sides and conclude."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Skills calculations",
+      "marks": "1–2",
+      "looksLike": "Grid references, scale, percentage change, mean, median or range.",
+      "tip": "Show working and units."
+     },
+     {
+      "type": "Fieldwork (Paper 3)",
+      "marks": "up to 9",
+      "looksLike": "Questions on your own fieldwork and on an unfamiliar investigation.",
+      "tip": "Know your hypothesis, methods, sampling, results and evaluation."
+     },
+     {
+      "type": "Issue evaluation (Paper 3)",
+      "marks": "9 (+ SPaG)",
+      "looksLike": "Use the pre-release booklet to justify a decision.",
+      "tip": "Study the booklet before the exam and quote its evidence."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "Edexcel Geography B. Paper 1 (Global geographical issues) and Paper 2 (UK geographical issues, with fieldwork): 1h 30m and 94 marks each, including 4 SPaG. Paper 3 (Making geographical decisions): 1h 30m, 64 marks, including 4 SPaG.",
+    "common": [
+     {
+      "type": "Multiple choice and short answers",
+      "marks": "1–2",
+      "looksLike": "Identify, define, or complete a graph.",
+      "tip": "Read the axes carefully."
+     },
+     {
+      "type": "Explain one or two",
+      "marks": "2–4",
+      "looksLike": "Explain one reason why… (2 marks) or two ways… (4 marks).",
+      "tip": "Develop one point; don’t list two different ones for a single-reason question."
+     },
+     {
+      "type": "Calculations",
+      "marks": "1–2",
+      "looksLike": "Percentages, means, ranges or rates of change.",
+      "tip": "Show working and give units."
+     },
+     {
+      "type": "8-mark assess or evaluate",
+      "marks": "8",
+      "looksLike": "Assess or evaluate using a named example or figures.",
+      "tip": "Weigh up and finish with a judgement."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "12-mark decision (Paper 3)",
+      "marks": "12 (+4 SPaG)",
+      "looksLike": "Select an option from the resource booklet and justify it.",
+      "tip": "Use evidence from the booklet and explain why other options are weaker."
+     },
+     {
+      "type": "Fieldwork questions (Paper 2)",
+      "marks": "up to 8",
+      "looksLike": "Questions on your fieldwork and data you are given.",
+      "tip": "Learn your methods and their limitations."
+     }
+    ]
+   },
+   "OCR": {
+    "papers": "OCR Geography B (Geography for Enquiring Minds): Paper 1 (Our natural world), Paper 2 (People and society) and Paper 3 (Geographical exploration), a decision-making paper with a resource booklet.",
+    "common": [
+     {
+      "type": "Multiple choice and short answers",
+      "marks": "1–3",
+      "looksLike": "Identify, define or describe from a figure.",
+      "tip": "Use the figure and quote data."
+     },
+     {
+      "type": "Medium-length explain",
+      "marks": "4–6",
+      "looksLike": "Explain a process or describe and explain a pattern.",
+      "tip": "Link each point to a reason."
+     },
+     {
+      "type": "Extended response",
+      "marks": "8–12",
+      "looksLike": "Discuss, assess or evaluate with examples. Some carry SPaG.",
+      "tip": "Use place-specific detail and reach a conclusion."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Decision making (Paper 3)",
+      "marks": "long answer",
+      "looksLike": "Use the resource booklet to make and justify a decision.",
+      "tip": "Weigh up options using evidence from the booklet."
+     },
+     {
+      "type": "Fieldwork questions",
+      "marks": "varies",
+      "looksLike": "Questions about your own and unfamiliar fieldwork.",
+      "tip": "Know your enquiry question, methods and evaluation."
+     }
+    ]
+   }
+  },
+  "Religious Studies": {
+   "AQA": {
+    "papers": "AQA Religious Studies A. Paper 1 (two religions) and Paper 2 (themes): 1h 45m each. From June 2026 each question is split into parts worth 1, 1, 4, 6 and 12 marks.",
+    "common": [
+     {
+      "type": "Multiple choice",
+      "marks": "1",
+      "looksLike": "Which one of the following…?",
+      "tip": "Read all four options first."
+     },
+     {
+      "type": "Short response",
+      "marks": "1",
+      "looksLike": "Name or give an example of a belief, practice or key term.",
+      "tip": "One word or a short phrase is enough."
+     },
+     {
+      "type": "Influences, differences or similarities",
+      "marks": "4",
+      "looksLike": "Explain two ways a belief influences believers, or two different ways a practice is carried out.",
+      "tip": "Two points, each developed with a further sentence."
+     },
+     {
+      "type": "Sources of authority",
+      "marks": "6",
+      "looksLike": "Explain two beliefs about…, referring to sacred writings or another source of authority.",
+      "tip": "Name the source and apply it to the question."
+     },
+     {
+      "type": "Evaluate a statement",
+      "marks": "12 (+3 SPaG on some)",
+      "looksLike": "Evaluate a statement with arguments for and against, including religious arguments.",
+      "tip": "Include religious views, both sides and a justified conclusion."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Non-religious views",
+      "marks": "in 12-markers",
+      "looksLike": "Theme questions often expect non-religious views, e.g. humanist, alongside religious ones.",
+      "tip": "Learn one non-religious view for each theme."
+     },
+     {
+      "type": "Changed mark pattern from 2026",
+      "marks": "—",
+      "looksLike": "The old 2-mark and 5-mark questions are replaced by 1-mark short responses and 6-mark sources of authority questions.",
+      "tip": "Older past papers use 1, 2, 4, 5 and 12, so adjust when you practise."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "Edexcel Religious Studies B: two papers, 1h 45m each. Each question has parts (a) 3 marks, (b) 4 marks, (c) 5 marks and (d) 12 marks, with SPaG on some (d) parts.",
+    "common": [
+     {
+      "type": "Outline three (a)",
+      "marks": "3",
+      "looksLike": "Outline three beliefs or ways…",
+      "tip": "Three separate short sentences."
+     },
+     {
+      "type": "Explain two (b)",
+      "marks": "4",
+      "looksLike": "Explain two reasons or ways…",
+      "tip": "Two points, each developed."
+     },
+     {
+      "type": "Explain two with a source of wisdom (c)",
+      "marks": "5",
+      "looksLike": "Explain two… referring to a source of wisdom and authority.",
+      "tip": "Two developed points plus one accurate source."
+     },
+     {
+      "type": "Evaluate a statement (d)",
+      "marks": "12 (+3 SPaG on some)",
+      "looksLike": "Evaluate the statement, considering arguments for and against.",
+      "tip": "Cover different viewpoints and end with a justified conclusion."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Different viewpoints in (d)",
+      "marks": "in 12-markers",
+      "looksLike": "Some (d) questions ask for different Christian views or non-religious views.",
+      "tip": "Read the bullet points under the question and cover each one."
+     }
+    ]
+   },
+   "OCR": {
+    "papers": "OCR Religious Studies: two beliefs and practices papers (1h each) and one Religion, philosophy and ethics paper (2h).",
+    "common": [
+     {
+      "type": "Short knowledge",
+      "marks": "3",
+      "looksLike": "Give three…, or outline a belief or practice.",
+      "tip": "Three distinct points."
+     },
+     {
+      "type": "Describe or explain",
+      "marks": "6",
+      "looksLike": "Explain or describe a belief or practice in detail.",
+      "tip": "Develop each point with a teaching or example."
+     },
+     {
+      "type": "Discuss a statement",
+      "marks": "15",
+      "looksLike": "\"Statement.\" Discuss, with religious and non-religious viewpoints.",
+      "tip": "Show a range of views and evaluate them."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Compare different groups",
+      "marks": "varies",
+      "looksLike": "Compare the attitudes of different Christian groups towards…",
+      "tip": "Name the groups, e.g. Catholics and Quakers."
+     }
+    ]
+   }
+  },
+  "Languages": {
+   "AQA": {
+    "papers": "AQA French, German or Spanish (new format, first exams 2026): Listening, Speaking, Reading and Writing, 25% each. Foundation or Higher tier.",
+    "common": [
+     {
+      "type": "Listening comprehension",
+      "marks": "32–40",
+      "looksLike": "Questions in English, answered in English or by ticking.",
+      "tip": "Use the reading time to underline key words."
+     },
+     {
+      "type": "Reading comprehension",
+      "marks": "40",
+      "looksLike": "Questions in English, answered in English or by ticking.",
+      "tip": "Watch for negatives and time words."
+     },
+     {
+      "type": "Translation into English (Reading)",
+      "marks": "10",
+      "looksLike": "At least 35 words (Foundation) or 50 words (Higher).",
+      "tip": "Translate every word, then make it sound natural."
+     },
+     {
+      "type": "Translation into the language (Writing)",
+      "marks": "10",
+      "looksLike": "Short sentences into the language.",
+      "tip": "Check verb endings, agreements and tenses."
+     },
+     {
+      "type": "Role-play and photo card (Speaking)",
+      "marks": "10 + 25",
+      "looksLike": "Respond to prompts, then talk about photos and have a conversation.",
+      "tip": "Give opinions with reasons and use more than one tense."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Dictation (Listening)",
+      "marks": "8 or 10",
+      "looksLike": "Write down short sentences you hear in the language.",
+      "tip": "Practise how sounds are spelled, including silent letters."
+     },
+     {
+      "type": "Reading aloud (Speaking)",
+      "marks": "15",
+      "looksLike": "Read a short text aloud, then answer questions on its theme.",
+      "tip": "Practise pronunciation out loud, not just in your head."
+     },
+     {
+      "type": "Grammar tasks (Foundation Writing)",
+      "marks": "5",
+      "looksLike": "Choose the right form of a word in five short sentences.",
+      "tip": "Check gender, agreement and verb endings."
+     },
+     {
+      "type": "Open-ended writing (Higher Writing)",
+      "marks": "25",
+      "looksLike": "About 150 words responding to two bullet points.",
+      "tip": "Plan to use past, present and future, with justified opinions."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "Edexcel French, German or Spanish (new format, first exams 2026): Speaking, Listening, Reading and Writing, 25% each. Foundation or Higher tier.",
+    "common": [
+     {
+      "type": "Listening comprehension",
+      "marks": "40",
+      "looksLike": "Multiple choice, multiple response and short answers in English.",
+      "tip": "Use the reading time well."
+     },
+     {
+      "type": "Reading comprehension",
+      "marks": "40",
+      "looksLike": "Multiple choice, multiple response and short answers in English.",
+      "tip": "Look for synonyms, not identical words."
+     },
+     {
+      "type": "Role-play (Speaking)",
+      "marks": "10",
+      "looksLike": "A short exchange following prompts.",
+      "tip": "Keep answers simple and accurate."
+     },
+     {
+      "type": "Picture task and conversation (Speaking)",
+      "marks": "12 + 16",
+      "looksLike": "Describe a picture, then have a conversation.",
+      "tip": "Prepare opinions and reasons on every theme."
+     },
+     {
+      "type": "Writing with bullet points",
+      "marks": "14–22",
+      "looksLike": "40–50, 80–90 or 130–150 words depending on tier and question.",
+      "tip": "Cover every bullet and use the tenses asked for."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Dictation (Listening)",
+      "marks": "10",
+      "looksLike": "Write single words into gaps and transcribe full sentences.",
+      "tip": "Practise sound–spelling links."
+     },
+     {
+      "type": "Read aloud (Speaking)",
+      "marks": "12",
+      "looksLike": "Read a short text, then answer two unprepared questions.",
+      "tip": "Practise reading aloud at home."
+     },
+     {
+      "type": "Translation passage (Higher)",
+      "marks": "10",
+      "looksLike": "A full passage into English (Reading) and into the language (Writing).",
+      "tip": "Don’t skip small words: they carry marks."
+     },
+     {
+      "type": "Picture description (Foundation Writing)",
+      "marks": "8",
+      "looksLike": "Four short sentences about an image.",
+      "tip": "Simple and accurate beats complex and wrong."
+     }
+    ]
+   }
+  },
+  "Business": {
+   "AQA": {
+    "papers": "Paper 1 (Influences of operations and HRM) and Paper 2 (Influences of marketing and finance): 1h 45m and 90 marks each. Section A has multiple choice and short answers; later sections use case studies.",
+    "common": [
+     {
+      "type": "Multiple choice",
+      "marks": "1",
+      "looksLike": "Choose a definition, factor or formula.",
+      "tip": "Rule out wrong options first."
+     },
+     {
+      "type": "Define or state",
+      "marks": "1–2",
+      "looksLike": "Give the meaning of a key term.",
+      "tip": "Learn precise definitions."
+     },
+     {
+      "type": "Calculations",
+      "marks": "2–4",
+      "looksLike": "Profit, revenue, break-even, margins or percentage change.",
+      "tip": "Write the formula, then give units (£ or %)."
+     },
+     {
+      "type": "Explain",
+      "marks": "2–4",
+      "looksLike": "Explain one benefit or drawback for the business.",
+      "tip": "Make a point, then say why it matters for this business."
+     },
+     {
+      "type": "Analyse",
+      "marks": "6",
+      "looksLike": "Analyse the impact of… on the business in the case study.",
+      "tip": "Build chains: this means… which leads to…"
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Justify a choice",
+      "marks": "9",
+      "looksLike": "Choose between two options and justify your choice.",
+      "tip": "Weigh both options, then explain why the other is weaker."
+     },
+     {
+      "type": "Evaluate",
+      "marks": "12",
+      "looksLike": "Evaluate whether… with a balanced argument and judgement.",
+      "tip": "Use case-study facts and finish with \"it depends on…\"."
+     },
+     {
+      "type": "Interpret financial data",
+      "marks": "2–6",
+      "looksLike": "Read a cash-flow forecast, income statement or graph.",
+      "tip": "Check the units and the time period."
+     }
+    ]
+   },
+   "Edexcel (Pearson)": {
+    "papers": "Paper 1 (Investigating small business) and Paper 2 (Building a business): 1h 45m and 90 marks each, in three sections of 35, 30 and 25 marks.",
+    "common": [
+     {
+      "type": "Multiple choice",
+      "marks": "1",
+      "looksLike": "Choose a definition, factor or formula.",
+      "tip": "Rule out wrong options first."
+     },
+     {
+      "type": "Define or state",
+      "marks": "1–2",
+      "looksLike": "Give the meaning of a key term.",
+      "tip": "Learn precise definitions."
+     },
+     {
+      "type": "Calculations",
+      "marks": "2–4",
+      "looksLike": "Profit, revenue, break-even, margins or percentage change.",
+      "tip": "Write the formula, then give units (£ or %)."
+     },
+     {
+      "type": "Explain",
+      "marks": "2–4",
+      "looksLike": "Explain one benefit or drawback for the business.",
+      "tip": "Make a point, then say why it matters for this business."
+     },
+     {
+      "type": "Analyse",
+      "marks": "6",
+      "looksLike": "Analyse the impact of… on the business in the case study.",
+      "tip": "Build chains: this means… which leads to…"
+     },
+     {
+      "type": "Discuss",
+      "marks": "6",
+      "looksLike": "Discuss the benefits or drawbacks of…",
+      "tip": "Develop both sides with linked reasons."
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Justify a choice",
+      "marks": "9",
+      "looksLike": "Choose between two options and justify your choice.",
+      "tip": "Weigh both options, then explain why the other is weaker."
+     },
+     {
+      "type": "Evaluate",
+      "marks": "12",
+      "looksLike": "Evaluate whether… with a balanced argument and judgement.",
+      "tip": "Use case-study facts and finish with \"it depends on…\"."
+     },
+     {
+      "type": "Interpret financial data",
+      "marks": "2–6",
+      "looksLike": "Read a cash-flow forecast, income statement or graph.",
+      "tip": "Check the units and the time period."
+     }
+    ]
+   },
+   "OCR": {
+    "papers": "Paper 1 (Business activity, marketing and people) and Paper 2 (Operations, finance and influences on business): 1h 30m and 80 marks each. Section A is multiple choice; Section B uses case studies.",
+    "common": [
+     {
+      "type": "Multiple choice",
+      "marks": "1",
+      "looksLike": "Choose a definition, factor or formula.",
+      "tip": "Rule out wrong options first."
+     },
+     {
+      "type": "Define or state",
+      "marks": "1–2",
+      "looksLike": "Give the meaning of a key term.",
+      "tip": "Learn precise definitions."
+     },
+     {
+      "type": "Calculations",
+      "marks": "2–4",
+      "looksLike": "Profit, revenue, break-even, margins or percentage change.",
+      "tip": "Write the formula, then give units (£ or %)."
+     },
+     {
+      "type": "Explain",
+      "marks": "2–4",
+      "looksLike": "Explain one benefit or drawback for the business.",
+      "tip": "Make a point, then say why it matters for this business."
+     },
+     {
+      "type": "Analyse",
+      "marks": "6",
+      "looksLike": "Analyse the impact of… on the business in the case study.",
+      "tip": "Build chains: this means… which leads to…"
+     }
+    ],
+    "lessCommon": [
+     {
+      "type": "Evaluate and recommend",
+      "marks": "long answer",
+      "looksLike": "Make and justify a recommendation for the business in the case study.",
+      "tip": "Use the case study figures and give a clear decision."
+     },
+     {
+      "type": "Interpret financial data",
+      "marks": "2–6",
+      "looksLike": "Read a cash-flow forecast, income statement or graph.",
+      "tip": "Check the units and the time period."
+     }
+    ]
+   }
+  }
+ }
+}
