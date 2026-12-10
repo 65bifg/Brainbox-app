@@ -1,0 +1,51 @@
+{
+  "subject": "Geography",
+  "board": "AQA",
+  "papers": "Paper 1 (Living with the physical environment) and Paper 2 (Challenges in the human environment): 1h 30m and 88 marks each, including 3 SPaG. Paper 3 (Geographical applications): 1h 15m, 76 marks, with a pre-release resource booklet and fieldwork questions.",
+  "common": [
+    {
+      "type": "Multiple choice and short answers",
+      "marks": "1–2",
+      "looksLike": "Identify, define or label from a figure.",
+      "tip": "Use the figure and quote figures with units."
+    },
+    {
+      "type": "Describe a figure",
+      "marks": "2–4",
+      "looksLike": "Describe the pattern on a map, graph or photo.",
+      "tip": "General pattern, then data, then any exception."
+    },
+    {
+      "type": "Explain a process",
+      "marks": "4–6",
+      "looksLike": "Explain how a landform forms or why an effect happens.",
+      "tip": "Go step by step with key terms."
+    },
+    {
+      "type": "Case study evaluation",
+      "marks": "9 (+3 SPaG on some)",
+      "looksLike": "Assess, evaluate or \"to what extent\" using a named example.",
+      "tip": "Use place-specific facts, weigh both sides and conclude."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Skills calculations",
+      "marks": "1–2",
+      "looksLike": "Grid references, scale, percentage change, mean, median or range.",
+      "tip": "Show working and units."
+    },
+    {
+      "type": "Fieldwork (Paper 3)",
+      "marks": "up to 9",
+      "looksLike": "Questions on your own fieldwork and on an unfamiliar investigation.",
+      "tip": "Know your hypothesis, methods, sampling, results and evaluation."
+    },
+    {
+      "type": "Issue evaluation (Paper 3)",
+      "marks": "9 (+ SPaG)",
+      "looksLike": "Use the pre-release booklet to justify a decision.",
+      "tip": "Study the booklet before the exam and quote its evidence."
+    }
+  ]
+}

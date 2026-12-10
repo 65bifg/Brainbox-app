@@ -1,0 +1,45 @@
+{
+  "subject": "English Language",
+  "board": "OCR",
+  "papers": "Component 01 (Communicating information and ideas, non-fiction) and Component 02 (Exploring effects and impact, fiction or literary non-fiction): 2h and 80 marks each, with 40 for reading and 40 for one writing task.",
+  "common": [
+    {
+      "type": "Short retrieval and explanation (Q1–Q2)",
+      "marks": "up to 6",
+      "looksLike": "Find information or explain an idea from a set part of a text.",
+      "tip": "Use the exact lines given and quote briefly."
+    },
+    {
+      "type": "Language and structure (Q3)",
+      "marks": "12",
+      "looksLike": "Explore how the writer uses language and structure to create an effect.",
+      "tip": "OCR marks language and structure together, so analyse both."
+    },
+    {
+      "type": "Compare or evaluate both texts (Q4)",
+      "marks": "18",
+      "looksLike": "Compare the two texts, or evaluate a statement about both.",
+      "tip": "Make a judgement and keep moving between the two texts."
+    },
+    {
+      "type": "Non-fiction writing (Component 01)",
+      "marks": "40",
+      "looksLike": "Write an article, speech, letter or blog for a clear purpose.",
+      "tip": "Answer one option only and match form, audience and purpose."
+    },
+    {
+      "type": "Creative writing (Component 02)",
+      "marks": "40",
+      "looksLike": "Write a story or description from a title, opening or image.",
+      "tip": "Decide your ending first so the piece has a shape."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Texts from different times",
+      "marks": "18",
+      "looksLike": "One text may be from the 19th century and the other modern.",
+      "tip": "Comment on how attitudes or contexts have changed."
+    }
+  ]
+}

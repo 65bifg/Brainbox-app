@@ -1,0 +1,51 @@
+{
+  "subject": "Religious Studies",
+  "board": "AQA",
+  "papers": "AQA Religious Studies A. Paper 1 (two religions) and Paper 2 (themes): 1h 45m each. From June 2026 each question is split into parts worth 1, 1, 4, 6 and 12 marks.",
+  "common": [
+    {
+      "type": "Multiple choice",
+      "marks": "1",
+      "looksLike": "Which one of the following…?",
+      "tip": "Read all four options first."
+    },
+    {
+      "type": "Short response",
+      "marks": "1",
+      "looksLike": "Name or give an example of a belief, practice or key term.",
+      "tip": "One word or a short phrase is enough."
+    },
+    {
+      "type": "Influences, differences or similarities",
+      "marks": "4",
+      "looksLike": "Explain two ways a belief influences believers, or two different ways a practice is carried out.",
+      "tip": "Two points, each developed with a further sentence."
+    },
+    {
+      "type": "Sources of authority",
+      "marks": "6",
+      "looksLike": "Explain two beliefs about…, referring to sacred writings or another source of authority.",
+      "tip": "Name the source and apply it to the question."
+    },
+    {
+      "type": "Evaluate a statement",
+      "marks": "12 (+3 SPaG on some)",
+      "looksLike": "Evaluate a statement with arguments for and against, including religious arguments.",
+      "tip": "Include religious views, both sides and a justified conclusion."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Non-religious views",
+      "marks": "in 12-markers",
+      "looksLike": "Theme questions often expect non-religious views, e.g. humanist, alongside religious ones.",
+      "tip": "Learn one non-religious view for each theme."
+    },
+    {
+      "type": "Changed mark pattern from 2026",
+      "marks": "—",
+      "looksLike": "The old 2-mark and 5-mark questions are replaced by 1-mark short responses and 6-mark sources of authority questions.",
+      "tip": "Older past papers use 1, 2, 4, 5 and 12, so adjust when you practise."
+    }
+  ]
+}

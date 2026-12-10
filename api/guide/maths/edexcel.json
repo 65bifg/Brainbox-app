@@ -1,0 +1,87 @@
+{
+  "subject": "Maths",
+  "board": "Edexcel (Pearson)",
+  "papers": "3 papers, 1h 30m and 80 marks each. Paper 1 is non-calculator; Papers 2 and 3 allow a calculator. Foundation (grades 1–5) or Higher (4–9).",
+  "common": [
+    {
+      "type": "Number: fractions, percentages, ratio",
+      "marks": "1–4",
+      "looksLike": "Work out a percentage change, share an amount in a ratio, or calculate with fractions.",
+      "tip": "Show every step. Method marks count even if the final answer slips."
+    },
+    {
+      "type": "Solve and rearrange",
+      "marks": "2–4",
+      "looksLike": "Solve linear or quadratic equations, or make a letter the subject of a formula.",
+      "tip": "Do the same to both sides and write each line under the last."
+    },
+    {
+      "type": "Area, volume and angles",
+      "marks": "2–5",
+      "looksLike": "Find missing angles with reasons, or areas and volumes of compound shapes.",
+      "tip": "For angles, give a reason for every step, e.g. \"angles on a straight line add to 180°\"."
+    },
+    {
+      "type": "Probability and statistics",
+      "marks": "2–4",
+      "looksLike": "Tree diagrams, averages from frequency tables, reading and drawing charts.",
+      "tip": "Check probabilities add up to 1 and say which average you used."
+    },
+    {
+      "type": "Multi-step problem solving",
+      "marks": "4–6",
+      "looksLike": "A real-life context, like a best buy or how many tins of paint, with no steps given.",
+      "tip": "Plan in words first, then finish with a sentence that answers the question."
+    },
+    {
+      "type": "\"Show that\" questions",
+      "marks": "2–4",
+      "looksLike": "You are given the answer and must show how to reach it.",
+      "tip": "Never just copy the answer. Your last line should match it exactly."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Algebraic proof",
+      "marks": "3–4",
+      "looksLike": "Prove a fact about odd, even or consecutive numbers.",
+      "tip": "Use 2n for even and 2n + 1 for odd, expand, then factorise to show the result."
+    },
+    {
+      "type": "Vector proof",
+      "marks": "4–5",
+      "looksLike": "Show that three points lie on a straight line or two lines are parallel.",
+      "tip": "Write each route in vectors and show one is a multiple of the other."
+    },
+    {
+      "type": "Iteration",
+      "marks": "3",
+      "looksLike": "Use a formula like xₙ₊₁ = … to find a solution to a set accuracy.",
+      "tip": "Use the ANS key on your calculator and write each value down."
+    },
+    {
+      "type": "Composite and inverse functions",
+      "marks": "2–3",
+      "looksLike": "Find fg(x) or f⁻¹(x).",
+      "tip": "For fg(x), apply g first. For an inverse, swap x and y, then rearrange."
+    },
+    {
+      "type": "Gradient and area under a curve",
+      "marks": "3–4",
+      "looksLike": "Draw a tangent to estimate a gradient, or estimate area with trapeziums, often on a speed–time graph.",
+      "tip": "Say what it means: the area under a speed–time graph is distance travelled."
+    },
+    {
+      "type": "Circle theorem proofs",
+      "marks": "4–5",
+      "looksLike": "Find angles giving reasons, or prove a theorem.",
+      "tip": "Write theorems in full, e.g. \"the angle at the centre is twice the angle at the circumference\"."
+    },
+    {
+      "type": "Bounds and error intervals",
+      "marks": "2–4",
+      "looksLike": "Find the upper or lower bound of a calculation.",
+      "tip": "For the largest value of a ÷ b, use the upper bound of a and the lower bound of b."
+    }
+  ]
+}

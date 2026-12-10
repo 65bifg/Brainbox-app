@@ -1,0 +1,60 @@
+{
+  "id": "hist-germany",
+  "subject": "History",
+  "boards": "all",
+  "name": "History: Germany 1918–1939",
+  "cards": [
+    {
+      "front": "When was the Weimar Republic’s constitution agreed?",
+      "back": "1919, in the town of Weimar"
+    },
+    {
+      "front": "Article 48",
+      "back": "Let the president rule by decree in an emergency"
+    },
+    {
+      "front": "Treaty of Versailles terms for Germany",
+      "back": "War guilt, reparations, army limited to 100,000 men, loss of land"
+    },
+    {
+      "front": "Year of hyperinflation",
+      "back": "1923"
+    },
+    {
+      "front": "Munich Putsch",
+      "back": "Hitler’s failed attempt to seize power in Munich, November 1923"
+    },
+    {
+      "front": "Stresemann’s achievements",
+      "back": "Rentenmark, Dawes Plan (1924), Locarno (1925), joining the League of Nations (1926)"
+    },
+    {
+      "front": "Effect of the Wall Street Crash on Germany",
+      "back": "US loans recalled and mass unemployment"
+    },
+    {
+      "front": "When did Hitler become Chancellor?",
+      "back": "30 January 1933"
+    },
+    {
+      "front": "Reichstag Fire",
+      "back": "February 1933; blamed on a communist and used to restrict freedoms"
+    },
+    {
+      "front": "Enabling Act",
+      "back": "March 1933; let Hitler make laws without the Reichstag"
+    },
+    {
+      "front": "Night of the Long Knives",
+      "back": "June 1934; SA leaders including Röhm were killed"
+    },
+    {
+      "front": "Nuremberg Laws",
+      "back": "1935; took citizenship from Jewish people and banned marriages with non-Jews"
+    },
+    {
+      "front": "Kristallnacht",
+      "back": "November 1938; attacks on Jewish homes, shops and synagogues"
+    }
+  ]
+}

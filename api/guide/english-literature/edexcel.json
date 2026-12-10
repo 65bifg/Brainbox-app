@@ -1,0 +1,45 @@
+{
+  "subject": "English Literature",
+  "board": "Edexcel (Pearson)",
+  "papers": "Paper 1 (Shakespeare and post-1914 literature): 1h 45m, 80 marks. Paper 2 (19th-century novel and poetry since 1789): 2h 15m, 80 marks. Closed book.",
+  "common": [
+    {
+      "type": "Shakespeare extract (part a)",
+      "marks": "20",
+      "looksLike": "Explore how Shakespeare presents… in this extract.",
+      "tip": "Stay in the extract and analyse language closely."
+    },
+    {
+      "type": "Shakespeare: rest of the play (part b)",
+      "marks": "20",
+      "looksLike": "Explain the importance of… elsewhere in the play, with context.",
+      "tip": "Do not reuse the extract. Context marks matter here."
+    },
+    {
+      "type": "Post-1914 play or novel essay",
+      "marks": "32 + 8 SPaG",
+      "looksLike": "One essay from a choice of two on your modern text.",
+      "tip": "SPaG is worth 8 here, so save time to check your writing."
+    },
+    {
+      "type": "19th-century novel (parts a and b)",
+      "marks": "20 + 20",
+      "looksLike": "Part (a) analyses an extract; part (b) explores the theme elsewhere in the novel.",
+      "tip": "Part (b) needs context, so link to Victorian society."
+    },
+    {
+      "type": "Anthology poetry comparison",
+      "marks": "20",
+      "looksLike": "Compare a named poem with one other from your collection.",
+      "tip": "Pick a second poem you know well with a clear link."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Unseen poetry comparison",
+      "marks": "20",
+      "looksLike": "Compare two unseen poems on a shared theme.",
+      "tip": "Spend about 45 minutes and compare methods, not just meanings."
+    }
+  ]
+}

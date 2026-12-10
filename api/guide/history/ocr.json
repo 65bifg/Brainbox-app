@@ -1,0 +1,69 @@
+{
+  "subject": "History",
+  "board": "OCR",
+  "papers": "OCR History B (Schools History Project). Paper 1 (thematic study and British depth study) and Paper 3 (period study and world depth study): 1h 45m and 80 marks each. Paper 2 (History Around Us, a site study): 1h, 40 marks plus 10 SPaG.",
+  "common": [
+    {
+      "type": "Short recall",
+      "marks": "3",
+      "looksLike": "Three 1-mark parts: name, identify or give one example.",
+      "tip": "Short answers are fine."
+    },
+    {
+      "type": "Organised summary",
+      "marks": "9",
+      "looksLike": "Write a clear and organised summary that analyses… with examples.",
+      "tip": "Group your examples around one idea, such as change or causes."
+    },
+    {
+      "type": "Explain",
+      "marks": "10",
+      "looksLike": "Explain the impact or experience of… with examples.",
+      "tip": "Two or three explained points with precise detail."
+    },
+    {
+      "type": "How far do you agree (choice of two)",
+      "marks": "18",
+      "looksLike": "A statement about the thematic or period study.",
+      "tip": "Argue both sides and reach a clear judgement."
+    },
+    {
+      "type": "Depth study essay (choice of two)",
+      "marks": "18–20",
+      "looksLike": "How far do you agree with a statement or a historian’s view?",
+      "tip": "Weigh the evidence and conclude clearly."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Identify and explain from an interpretation",
+      "marks": "3",
+      "looksLike": "Using Interpretation A, identify one way the historian argues…",
+      "tip": "Quote it, then explain it."
+    },
+    {
+      "type": "Further research",
+      "marks": "5",
+      "looksLike": "Choose one aspect of Interpretation A to research and explain how it would help.",
+      "tip": "Say what you would research, which sources and what it would show."
+    },
+    {
+      "type": "How far do interpretations differ",
+      "marks": "12",
+      "looksLike": "How far do Interpretations B and C differ, and what might explain it?",
+      "tip": "Compare their arguments, then explain the differences."
+    },
+    {
+      "type": "Source questions (world depth study)",
+      "marks": "7–15",
+      "looksLike": "What a source tells us, or how useful several sources are.",
+      "tip": "Combine the source content with your own knowledge."
+    },
+    {
+      "type": "History Around Us",
+      "marks": "20 each",
+      "looksLike": "Explain or judge how the site shows its history.",
+      "tip": "Use physical features of the site as evidence."
+    }
+  ]
+}

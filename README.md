@@ -29,6 +29,22 @@ All endpoints are `GET` and return JSON.
 
 Board names can be short: `aqa`, `edexcel` or `ocr`. `subject=Combined Science` returns Biology, Chemistry and Physics decks.
 
+## Use the API without running anything
+
+The same data is published as static JSON files in `api/`, so anyone can use it straight from GitHub:
+
+```
+https://cdn.jsdelivr.net/gh/65bifg/Brainbox-app@main/api/index.json
+https://cdn.jsdelivr.net/gh/65bifg/Brainbox-app@main/api/subjects.json
+https://cdn.jsdelivr.net/gh/65bifg/Brainbox-app@main/api/decks.json
+https://cdn.jsdelivr.net/gh/65bifg/Brainbox-app@main/api/decks/macbeth.json
+https://cdn.jsdelivr.net/gh/65bifg/Brainbox-app@main/api/guide/history/edexcel.json
+```
+
+Guide files are at `api/guide/{subject}/{aqa|edexcel|ocr}.json`, with subjects in lower case and spaces as hyphens (e.g. `english-literature`). After changing anything in `data/`, run `npm run build` and commit the `api/` folder.
+
+To host the app and API together at `https://65bifg.github.io/Brainbox-app/`, turn on Pages (Settings > Pages > Source: GitHub Actions), then run the "Deploy to GitHub Pages" workflow from the Actions tab.
+
 ## Project layout
 
 ```
@@ -37,6 +53,8 @@ data/decks.json      26 ready-made GCSE decks
 data/guide.json      exam question-type guides by subject and board
 server.js            the API and static file server
 test/api.test.js     API tests
+scripts/build-static.js  builds the static api/ folder
+api/                 static JSON copy of the API
 ```
 
 ## Notes

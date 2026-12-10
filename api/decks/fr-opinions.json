@@ -1,0 +1,56 @@
+{
+  "id": "fr-opinions",
+  "subject": "French",
+  "boards": "all",
+  "name": "French: opinions and time phrases",
+  "cards": [
+    {
+      "front": "à mon avis",
+      "back": "in my opinion"
+    },
+    {
+      "front": "je pense que",
+      "back": "I think that"
+    },
+    {
+      "front": "parce que",
+      "back": "because"
+    },
+    {
+      "front": "cependant",
+      "back": "however"
+    },
+    {
+      "front": "par contre",
+      "back": "on the other hand"
+    },
+    {
+      "front": "c’était",
+      "back": "it was"
+    },
+    {
+      "front": "je vais + infinitive",
+      "back": "I am going to… (near future)"
+    },
+    {
+      "front": "l’année dernière",
+      "back": "last year"
+    },
+    {
+      "front": "quand j’étais petit(e)",
+      "back": "when I was little"
+    },
+    {
+      "front": "si j’avais le choix",
+      "back": "if I had the choice"
+    },
+    {
+      "front": "il y avait",
+      "back": "there was / there were"
+    },
+    {
+      "front": "le week-end prochain",
+      "back": "next weekend"
+    }
+  ]
+}

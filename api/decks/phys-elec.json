@@ -1,0 +1,56 @@
+{
+  "id": "phys-elec",
+  "subject": "Physics",
+  "boards": "all",
+  "name": "Physics: energy and electricity",
+  "cards": [
+    {
+      "front": "Unit of energy",
+      "back": "Joule (J)"
+    },
+    {
+      "front": "Unit of power",
+      "back": "Watt (W): 1 W is 1 J per second"
+    },
+    {
+      "front": "Current in a series circuit",
+      "back": "The same everywhere in the circuit"
+    },
+    {
+      "front": "Potential difference in parallel",
+      "back": "The same across each branch"
+    },
+    {
+      "front": "What happens to a filament lamp’s resistance as it heats up?",
+      "back": "It increases"
+    },
+    {
+      "front": "What does a diode do?",
+      "back": "Lets current flow in one direction only"
+    },
+    {
+      "front": "UK mains supply",
+      "back": "Alternating current at about 230 V and 50 Hz"
+    },
+    {
+      "front": "Earth wire",
+      "back": "Green and yellow; carries current away safely if there is a fault"
+    },
+    {
+      "front": "Live wire colour",
+      "back": "Brown"
+    },
+    {
+      "front": "Neutral wire colour",
+      "back": "Blue"
+    },
+    {
+      "front": "Renewable energy resources",
+      "back": "Wind, solar, hydroelectric, tidal, wave, geothermal and biofuel"
+    },
+    {
+      "front": "Non-renewable energy resources",
+      "back": "Coal, oil, gas and nuclear fuel"
+    }
+  ]
+}

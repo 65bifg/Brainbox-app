@@ -1,0 +1,63 @@
+{
+  "subject": "Spanish",
+  "board": "Edexcel (Pearson)",
+  "papers": "Edexcel French, German or Spanish (new format, first exams 2026): Speaking, Listening, Reading and Writing, 25% each. Foundation or Higher tier.",
+  "common": [
+    {
+      "type": "Listening comprehension",
+      "marks": "40",
+      "looksLike": "Multiple choice, multiple response and short answers in English.",
+      "tip": "Use the reading time well."
+    },
+    {
+      "type": "Reading comprehension",
+      "marks": "40",
+      "looksLike": "Multiple choice, multiple response and short answers in English.",
+      "tip": "Look for synonyms, not identical words."
+    },
+    {
+      "type": "Role-play (Speaking)",
+      "marks": "10",
+      "looksLike": "A short exchange following prompts.",
+      "tip": "Keep answers simple and accurate."
+    },
+    {
+      "type": "Picture task and conversation (Speaking)",
+      "marks": "12 + 16",
+      "looksLike": "Describe a picture, then have a conversation.",
+      "tip": "Prepare opinions and reasons on every theme."
+    },
+    {
+      "type": "Writing with bullet points",
+      "marks": "14–22",
+      "looksLike": "40–50, 80–90 or 130–150 words depending on tier and question.",
+      "tip": "Cover every bullet and use the tenses asked for."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Dictation (Listening)",
+      "marks": "10",
+      "looksLike": "Write single words into gaps and transcribe full sentences.",
+      "tip": "Practise sound–spelling links."
+    },
+    {
+      "type": "Read aloud (Speaking)",
+      "marks": "12",
+      "looksLike": "Read a short text, then answer two unprepared questions.",
+      "tip": "Practise reading aloud at home."
+    },
+    {
+      "type": "Translation passage (Higher)",
+      "marks": "10",
+      "looksLike": "A full passage into English (Reading) and into the language (Writing).",
+      "tip": "Don’t skip small words: they carry marks."
+    },
+    {
+      "type": "Picture description (Foundation Writing)",
+      "marks": "8",
+      "looksLike": "Four short sentences about an image.",
+      "tip": "Simple and accurate beats complex and wrong."
+    }
+  ]
+}

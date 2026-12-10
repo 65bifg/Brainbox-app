@@ -1,0 +1,56 @@
+{
+  "id": "de-useful",
+  "subject": "German",
+  "boards": "all",
+  "name": "German: useful words and phrases",
+  "cards": [
+    {
+      "front": "jedoch",
+      "back": "however"
+    },
+    {
+      "front": "außerdem",
+      "back": "also, furthermore"
+    },
+    {
+      "front": "deshalb",
+      "back": "therefore"
+    },
+    {
+      "front": "ich möchte",
+      "back": "I would like"
+    },
+    {
+      "front": "letztes Jahr",
+      "back": "last year"
+    },
+    {
+      "front": "das Wochenende",
+      "back": "the weekend"
+    },
+    {
+      "front": "langweilig",
+      "back": "boring"
+    },
+    {
+      "front": "lustig",
+      "back": "funny, fun"
+    },
+    {
+      "front": "ich muss",
+      "back": "I must, I have to"
+    },
+    {
+      "front": "ich werde + infinitive",
+      "back": "I will… (future)"
+    },
+    {
+      "front": "gestern",
+      "back": "yesterday"
+    },
+    {
+      "front": "weil",
+      "back": "because (sends the verb to the end)"
+    }
+  ]
+}

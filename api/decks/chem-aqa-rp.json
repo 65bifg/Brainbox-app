@@ -1,0 +1,46 @@
+{
+  "id": "chem-aqa-rp",
+  "subject": "Chemistry",
+  "boards": [
+    "AQA"
+  ],
+  "name": "Chemistry: AQA required practicals",
+  "cards": [
+    {
+      "front": "RP1 Making salts",
+      "back": "Make a pure, dry soluble salt from an insoluble oxide or carbonate"
+    },
+    {
+      "front": "RP2 Neutralisation (Chemistry only)",
+      "back": "Titration to find the volumes of acid and alkali that react"
+    },
+    {
+      "front": "RP3 Electrolysis",
+      "back": "What forms at each electrode when aqueous solutions are electrolysed"
+    },
+    {
+      "front": "RP4 Temperature changes",
+      "back": "Temperature change in reactions like neutralisation or displacement"
+    },
+    {
+      "front": "RP5 Rates of reaction",
+      "back": "Effect of concentration on rate, by gas volume or a colour change"
+    },
+    {
+      "front": "RP6 Chromatography",
+      "back": "Separate coloured substances and calculate Rf values"
+    },
+    {
+      "front": "RP7 Identifying ions (Chemistry only)",
+      "back": "Flame tests, hydroxide precipitates, and tests for carbonate, halide and sulfate ions"
+    },
+    {
+      "front": "RP8 Water purification",
+      "back": "Test pH and dissolved solids, then purify by distillation"
+    },
+    {
+      "front": "Rf value",
+      "back": "distance moved by the substance ÷ distance moved by the solvent"
+    }
+  ]
+}

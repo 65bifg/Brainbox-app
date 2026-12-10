@@ -1,0 +1,56 @@
+{
+  "id": "geo-rivcoast",
+  "subject": "Geography",
+  "boards": "all",
+  "name": "Geography: rivers and coasts",
+  "cards": [
+    {
+      "front": "Hydraulic action",
+      "back": "The force of water hitting the rock"
+    },
+    {
+      "front": "Abrasion",
+      "back": "Rocks carried by water scrape the bed and banks"
+    },
+    {
+      "front": "Attrition",
+      "back": "Rocks knock together and become smaller and rounder"
+    },
+    {
+      "front": "Solution",
+      "back": "Water dissolves some rocks, e.g. limestone"
+    },
+    {
+      "front": "Traction",
+      "back": "Large boulders rolled along the bed"
+    },
+    {
+      "front": "Saltation",
+      "back": "Small stones bounce along the bed"
+    },
+    {
+      "front": "How a waterfall forms",
+      "back": "Soft rock erodes under hard rock, an overhang collapses and the waterfall retreats, leaving a gorge"
+    },
+    {
+      "front": "Meander to oxbow lake",
+      "back": "Erosion narrows the neck, a flood cuts through, and deposition seals off the old loop"
+    },
+    {
+      "front": "Longshore drift",
+      "back": "Swash carries sediment up the beach at an angle; backwash drags it straight back down"
+    },
+    {
+      "front": "Hard engineering on coasts",
+      "back": "Sea walls, groynes, rock armour and gabions"
+    },
+    {
+      "front": "Soft engineering on coasts",
+      "back": "Beach nourishment, dune regeneration and managed retreat"
+    },
+    {
+      "front": "Spit",
+      "back": "A ridge of sand built by longshore drift where the coastline changes direction"
+    }
+  ]
+}

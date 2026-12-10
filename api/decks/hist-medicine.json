@@ -1,0 +1,67 @@
+{
+  "id": "hist-medicine",
+  "subject": "History",
+  "boards": [
+    "AQA",
+    "Edexcel (Pearson)"
+  ],
+  "name": "History: medicine through time",
+  "cards": [
+    {
+      "front": "The four humours",
+      "back": "Blood, phlegm, yellow bile and black bile (Hippocrates and Galen)"
+    },
+    {
+      "front": "When did the Black Death reach England?",
+      "back": "1348"
+    },
+    {
+      "front": "Andreas Vesalius",
+      "back": "His 1543 book corrected Galen’s mistakes about anatomy"
+    },
+    {
+      "front": "William Harvey",
+      "back": "Showed blood circulates, pumped by the heart (1628)"
+    },
+    {
+      "front": "Edward Jenner",
+      "back": "Smallpox vaccination using cowpox (1796)"
+    },
+    {
+      "front": "Louis Pasteur",
+      "back": "Germ theory (1861)"
+    },
+    {
+      "front": "Robert Koch",
+      "back": "Identified the bacteria behind specific diseases, e.g. TB (1882)"
+    },
+    {
+      "front": "John Snow",
+      "back": "Linked cholera to the Broad Street water pump (1854)"
+    },
+    {
+      "front": "Joseph Lister",
+      "back": "Antiseptic surgery using carbolic acid (1860s)"
+    },
+    {
+      "front": "James Simpson",
+      "back": "Chloroform as an anaesthetic (1847)"
+    },
+    {
+      "front": "Public Health Act 1875",
+      "back": "Made councils provide clean water and sewers"
+    },
+    {
+      "front": "Alexander Fleming",
+      "back": "Discovered penicillin (1928)"
+    },
+    {
+      "front": "Florey and Chain",
+      "back": "Developed penicillin for mass production (1940s)"
+    },
+    {
+      "front": "When was the NHS founded?",
+      "back": "1948"
+    }
+  ]
+}

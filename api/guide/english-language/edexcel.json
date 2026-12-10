@@ -1,0 +1,57 @@
+{
+  "subject": "English Language",
+  "board": "Edexcel (Pearson)",
+  "papers": "Paper 1 (Fiction and imaginative writing): 1h 45m, 64 marks. Paper 2 (Non-fiction and transactional writing): 2h 5m, 96 marks.",
+  "common": [
+    {
+      "type": "Short retrieval (P1 Q1–Q2)",
+      "marks": "1–2",
+      "looksLike": "Identify or give an example from a set group of lines.",
+      "tip": "Keep it short and stay in the lines given."
+    },
+    {
+      "type": "Language and structure (P1 Q3)",
+      "marks": "6",
+      "looksLike": "Analyse how the writer uses language and structure to…",
+      "tip": "Cover both language and structure with short quotes."
+    },
+    {
+      "type": "Evaluate (P1 Q4)",
+      "marks": "15",
+      "looksLike": "Evaluate how successfully the writer creates… in a section of the text.",
+      "tip": "Give a judgement early, then support it with methods and quotes."
+    },
+    {
+      "type": "Imaginative writing (P1 Q5 or Q6)",
+      "marks": "40",
+      "looksLike": "Write a story or description; one option usually has images.",
+      "tip": "Pick the option you can plan fastest and leave time to proofread."
+    },
+    {
+      "type": "Transactional writing (P2 Q8 or Q9)",
+      "marks": "40",
+      "looksLike": "Write a speech, article, letter or review for a set purpose.",
+      "tip": "Use the features of the form, e.g. a headline and subheadings for an article."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Non-fiction language and structure (P2 Q3 and Q6)",
+      "marks": "15 each",
+      "looksLike": "Analyse how the writer uses language and structure in each text.",
+      "tip": "Treat these as mini essays: they are worth a lot."
+    },
+    {
+      "type": "Synthesis (P2 Q7a)",
+      "marks": "6",
+      "looksLike": "Use both texts to explain what they have in common or how they differ.",
+      "tip": "It is about content, not methods. Pair points from both texts."
+    },
+    {
+      "type": "Compare ideas and perspectives (P2 Q7b)",
+      "marks": "14",
+      "looksLike": "Compare how the writers present ideas and perspectives about…",
+      "tip": "Compare methods as well as views, quoting from both."
+    }
+  ]
+}

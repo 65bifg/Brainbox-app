@@ -1,0 +1,33 @@
+{
+  "subject": "Religious Studies",
+  "board": "OCR",
+  "papers": "OCR Religious Studies: two beliefs and practices papers (1h each) and one Religion, philosophy and ethics paper (2h).",
+  "common": [
+    {
+      "type": "Short knowledge",
+      "marks": "3",
+      "looksLike": "Give three…, or outline a belief or practice.",
+      "tip": "Three distinct points."
+    },
+    {
+      "type": "Describe or explain",
+      "marks": "6",
+      "looksLike": "Explain or describe a belief or practice in detail.",
+      "tip": "Develop each point with a teaching or example."
+    },
+    {
+      "type": "Discuss a statement",
+      "marks": "15",
+      "looksLike": "\"Statement.\" Discuss, with religious and non-religious viewpoints.",
+      "tip": "Show a range of views and evaluate them."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Compare different groups",
+      "marks": "varies",
+      "looksLike": "Compare the attitudes of different Christian groups towards…",
+      "tip": "Name the groups, e.g. Catholics and Quakers."
+    }
+  ]
+}

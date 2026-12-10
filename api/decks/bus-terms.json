@@ -1,0 +1,56 @@
+{
+  "id": "bus-terms",
+  "subject": "Business",
+  "boards": "all",
+  "name": "Business: key terms and formulas",
+  "cards": [
+    {
+      "front": "Revenue",
+      "back": "price × quantity sold"
+    },
+    {
+      "front": "Total costs",
+      "back": "fixed costs + variable costs"
+    },
+    {
+      "front": "Profit",
+      "back": "revenue − total costs"
+    },
+    {
+      "front": "Break-even output",
+      "back": "fixed costs ÷ (selling price − variable cost per unit)"
+    },
+    {
+      "front": "Gross profit margin",
+      "back": "gross profit ÷ revenue × 100"
+    },
+    {
+      "front": "Net profit margin",
+      "back": "net profit ÷ revenue × 100"
+    },
+    {
+      "front": "Average rate of return",
+      "back": "average annual profit ÷ cost of investment × 100"
+    },
+    {
+      "front": "Stakeholder",
+      "back": "Anyone with an interest in a business"
+    },
+    {
+      "front": "Market segmentation",
+      "back": "Splitting a market into groups of similar customers"
+    },
+    {
+      "front": "Marketing mix (4 Ps)",
+      "back": "Product, price, place and promotion"
+    },
+    {
+      "front": "Limited liability",
+      "back": "Owners can only lose the money they invested"
+    },
+    {
+      "front": "Cash flow",
+      "back": "Money moving into and out of a business"
+    }
+  ]
+}

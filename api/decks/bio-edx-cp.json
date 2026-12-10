@@ -1,0 +1,42 @@
+{
+  "id": "bio-edx-cp",
+  "subject": "Biology",
+  "boards": [
+    "Edexcel (Pearson)"
+  ],
+  "name": "Biology: Edexcel core practicals",
+  "cards": [
+    {
+      "front": "CP 1.6",
+      "back": "Look at specimens with a microscope: magnification and labelled drawings"
+    },
+    {
+      "front": "CP 1.10",
+      "back": "Effect of pH on enzyme activity"
+    },
+    {
+      "front": "CP 1.13B (Biology only)",
+      "back": "Food tests for starch, reducing sugars, proteins and fats"
+    },
+    {
+      "front": "CP 1.16",
+      "back": "Osmosis in potatoes"
+    },
+    {
+      "front": "CP 5.18B (Biology only)",
+      "back": "Effect of antiseptics, antibiotics or plant extracts on microbial cultures"
+    },
+    {
+      "front": "CP 6.5",
+      "back": "Effect of light intensity on the rate of photosynthesis"
+    },
+    {
+      "front": "CP 8.11",
+      "back": "Rate of respiration in living organisms"
+    },
+    {
+      "front": "CP 9.5",
+      "back": "Fieldwork using quadrats and belt transects"
+    }
+  ]
+}

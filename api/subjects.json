@@ -1,0 +1,134 @@
+[
+  {
+    "subject": "Biology",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 3
+  },
+  {
+    "subject": "Business",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 1
+  },
+  {
+    "subject": "Chemistry",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 2
+  },
+  {
+    "subject": "Combined Science",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 0
+  },
+  {
+    "subject": "Computer Science",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 2
+  },
+  {
+    "subject": "English Language",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 1
+  },
+  {
+    "subject": "English Literature",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 4
+  },
+  {
+    "subject": "French",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)"
+    ],
+    "decks": 1
+  },
+  {
+    "subject": "Geography",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 2
+  },
+  {
+    "subject": "German",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)"
+    ],
+    "decks": 1
+  },
+  {
+    "subject": "History",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 3
+  },
+  {
+    "subject": "Maths",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 1
+  },
+  {
+    "subject": "Physics",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 2
+  },
+  {
+    "subject": "Religious Studies",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)",
+      "OCR"
+    ],
+    "decks": 2
+  },
+  {
+    "subject": "Spanish",
+    "guide": [
+      "AQA",
+      "Edexcel (Pearson)"
+    ],
+    "decks": 1
+  }
+]

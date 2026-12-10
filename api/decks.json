@@ -1,0 +1,193 @@
+[
+  {
+    "id": "maths-higher",
+    "subject": "Maths",
+    "boards": "all",
+    "name": "Maths: Higher formulas and facts",
+    "cardCount": 14
+  },
+  {
+    "id": "eng-terms",
+    "subject": "English Language",
+    "boards": "all",
+    "name": "English: language and structure terms",
+    "cardCount": 12
+  },
+  {
+    "id": "macbeth",
+    "subject": "English Literature",
+    "boards": "all",
+    "name": "Macbeth: plot and context",
+    "cardCount": 12
+  },
+  {
+    "id": "carol",
+    "subject": "English Literature",
+    "boards": "all",
+    "name": "A Christmas Carol: plot and context",
+    "cardCount": 12
+  },
+  {
+    "id": "inspector",
+    "subject": "English Literature",
+    "boards": "all",
+    "name": "An Inspector Calls: plot and context",
+    "cardCount": 12
+  },
+  {
+    "id": "jekyll",
+    "subject": "English Literature",
+    "boards": "all",
+    "name": "Jekyll and Hyde: plot and context",
+    "cardCount": 11
+  },
+  {
+    "id": "bio-infection",
+    "subject": "Biology",
+    "boards": "all",
+    "name": "Biology: infection and response",
+    "cardCount": 12
+  },
+  {
+    "id": "bio-aqa-rp",
+    "subject": "Biology",
+    "boards": [
+      "AQA"
+    ],
+    "name": "Biology: AQA required practicals",
+    "cardCount": 11
+  },
+  {
+    "id": "bio-edx-cp",
+    "subject": "Biology",
+    "boards": [
+      "Edexcel (Pearson)"
+    ],
+    "name": "Biology: Edexcel core practicals",
+    "cardCount": 8
+  },
+  {
+    "id": "chem-quant",
+    "subject": "Chemistry",
+    "boards": "all",
+    "name": "Chemistry: amounts and rates",
+    "cardCount": 12
+  },
+  {
+    "id": "chem-aqa-rp",
+    "subject": "Chemistry",
+    "boards": [
+      "AQA"
+    ],
+    "name": "Chemistry: AQA required practicals",
+    "cardCount": 9
+  },
+  {
+    "id": "phys-eq",
+    "subject": "Physics",
+    "boards": "all",
+    "name": "Physics: key equations",
+    "cardCount": 15
+  },
+  {
+    "id": "phys-elec",
+    "subject": "Physics",
+    "boards": "all",
+    "name": "Physics: energy and electricity",
+    "cardCount": 12
+  },
+  {
+    "id": "cs-data",
+    "subject": "Computer Science",
+    "boards": "all",
+    "name": "Computer Science: data representation",
+    "cardCount": 12
+  },
+  {
+    "id": "cs-net",
+    "subject": "Computer Science",
+    "boards": "all",
+    "name": "Computer Science: networks and security",
+    "cardCount": 12
+  },
+  {
+    "id": "hist-germany",
+    "subject": "History",
+    "boards": "all",
+    "name": "History: Germany 1918–1939",
+    "cardCount": 13
+  },
+  {
+    "id": "hist-medicine",
+    "subject": "History",
+    "boards": [
+      "AQA",
+      "Edexcel (Pearson)"
+    ],
+    "name": "History: medicine through time",
+    "cardCount": 14
+  },
+  {
+    "id": "hist-eliz",
+    "subject": "History",
+    "boards": "all",
+    "name": "History: Elizabethan England",
+    "cardCount": 11
+  },
+  {
+    "id": "geo-tect",
+    "subject": "Geography",
+    "boards": "all",
+    "name": "Geography: tectonic hazards",
+    "cardCount": 9
+  },
+  {
+    "id": "geo-rivcoast",
+    "subject": "Geography",
+    "boards": "all",
+    "name": "Geography: rivers and coasts",
+    "cardCount": 12
+  },
+  {
+    "id": "rs-christ",
+    "subject": "Religious Studies",
+    "boards": "all",
+    "name": "RS: Christian beliefs and practices",
+    "cardCount": 10
+  },
+  {
+    "id": "rs-islam",
+    "subject": "Religious Studies",
+    "boards": "all",
+    "name": "RS: Muslim beliefs and practices",
+    "cardCount": 11
+  },
+  {
+    "id": "fr-opinions",
+    "subject": "French",
+    "boards": "all",
+    "name": "French: opinions and time phrases",
+    "cardCount": 12
+  },
+  {
+    "id": "es-useful",
+    "subject": "Spanish",
+    "boards": "all",
+    "name": "Spanish: useful words and phrases",
+    "cardCount": 12
+  },
+  {
+    "id": "de-useful",
+    "subject": "German",
+    "boards": "all",
+    "name": "German: useful words and phrases",
+    "cardCount": 12
+  },
+  {
+    "id": "bus-terms",
+    "subject": "Business",
+    "boards": "all",
+    "name": "Business: key terms and formulas",
+    "cardCount": 12
+  }
+]

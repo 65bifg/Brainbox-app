@@ -1,0 +1,52 @@
+{
+  "id": "hist-eliz",
+  "subject": "History",
+  "boards": "all",
+  "name": "History: Elizabethan England",
+  "cards": [
+    {
+      "front": "Elizabeth I’s reign",
+      "back": "1558 to 1603"
+    },
+    {
+      "front": "Religious Settlement",
+      "back": "1559: the Act of Supremacy and the Act of Uniformity"
+    },
+    {
+      "front": "When did Mary, Queen of Scots flee to England?",
+      "back": "1568"
+    },
+    {
+      "front": "Revolt of the Northern Earls",
+      "back": "1569"
+    },
+    {
+      "front": "When did the Pope excommunicate Elizabeth?",
+      "back": "1570"
+    },
+    {
+      "front": "Babington Plot",
+      "back": "1586; led to Mary’s execution in 1587"
+    },
+    {
+      "front": "Spanish Armada",
+      "back": "1588"
+    },
+    {
+      "front": "Francis Drake",
+      "back": "Sailed around the world, 1577 to 1580"
+    },
+    {
+      "front": "Puritans",
+      "back": "Protestants who wanted simpler worship"
+    },
+    {
+      "front": "Recusants",
+      "back": "Catholics who refused to attend Church of England services"
+    },
+    {
+      "front": "Poor Law",
+      "back": "1601 Act for the Relief of the Poor"
+    }
+  ]
+}

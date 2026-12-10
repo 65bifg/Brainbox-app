@@ -1,0 +1,48 @@
+{
+  "id": "rs-christ",
+  "subject": "Religious Studies",
+  "boards": "all",
+  "name": "RS: Christian beliefs and practices",
+  "cards": [
+    {
+      "front": "Trinity",
+      "back": "One God in three persons: Father, Son and Holy Spirit"
+    },
+    {
+      "front": "Incarnation",
+      "back": "God became human in Jesus"
+    },
+    {
+      "front": "Atonement",
+      "back": "Jesus’s death restores the relationship between God and humanity"
+    },
+    {
+      "front": "Resurrection",
+      "back": "Jesus rose from the dead on the third day"
+    },
+    {
+      "front": "Sacraments",
+      "back": "Rituals through which Christians believe they receive God’s grace, e.g. baptism and the Eucharist"
+    },
+    {
+      "front": "Eucharist",
+      "back": "Remembering the Last Supper with bread and wine"
+    },
+    {
+      "front": "Agape",
+      "back": "Selfless, unconditional love"
+    },
+    {
+      "front": "Places of Christian pilgrimage",
+      "back": "Lourdes, Walsingham, Iona and Jerusalem"
+    },
+    {
+      "front": "Catholic belief about the afterlife",
+      "back": "Heaven, hell and purgatory"
+    },
+    {
+      "front": "Problem of evil",
+      "back": "If God is all-loving and all-powerful, why does evil exist?"
+    }
+  ]
+}

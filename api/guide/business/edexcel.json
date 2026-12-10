@@ -1,0 +1,63 @@
+{
+  "subject": "Business",
+  "board": "Edexcel (Pearson)",
+  "papers": "Paper 1 (Investigating small business) and Paper 2 (Building a business): 1h 45m and 90 marks each, in three sections of 35, 30 and 25 marks.",
+  "common": [
+    {
+      "type": "Multiple choice",
+      "marks": "1",
+      "looksLike": "Choose a definition, factor or formula.",
+      "tip": "Rule out wrong options first."
+    },
+    {
+      "type": "Define or state",
+      "marks": "1–2",
+      "looksLike": "Give the meaning of a key term.",
+      "tip": "Learn precise definitions."
+    },
+    {
+      "type": "Calculations",
+      "marks": "2–4",
+      "looksLike": "Profit, revenue, break-even, margins or percentage change.",
+      "tip": "Write the formula, then give units (£ or %)."
+    },
+    {
+      "type": "Explain",
+      "marks": "2–4",
+      "looksLike": "Explain one benefit or drawback for the business.",
+      "tip": "Make a point, then say why it matters for this business."
+    },
+    {
+      "type": "Analyse",
+      "marks": "6",
+      "looksLike": "Analyse the impact of… on the business in the case study.",
+      "tip": "Build chains: this means… which leads to…"
+    },
+    {
+      "type": "Discuss",
+      "marks": "6",
+      "looksLike": "Discuss the benefits or drawbacks of…",
+      "tip": "Develop both sides with linked reasons."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Justify a choice",
+      "marks": "9",
+      "looksLike": "Choose between two options and justify your choice.",
+      "tip": "Weigh both options, then explain why the other is weaker."
+    },
+    {
+      "type": "Evaluate",
+      "marks": "12",
+      "looksLike": "Evaluate whether… with a balanced argument and judgement.",
+      "tip": "Use case-study facts and finish with \"it depends on…\"."
+    },
+    {
+      "type": "Interpret financial data",
+      "marks": "2–6",
+      "looksLike": "Read a cash-flow forecast, income statement or graph.",
+      "tip": "Check the units and the time period."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "rs-islam",
+  "subject": "Religious Studies",
+  "boards": "all",
+  "name": "RS: Muslim beliefs and practices",
+  "cards": [
+    {
+      "front": "Tawhid",
+      "back": "Belief in the oneness of God (Allah)"
+    },
+    {
+      "front": "The Five Pillars (Sunni)",
+      "back": "Shahadah, salah, zakah, sawm and hajj"
+    },
+    {
+      "front": "Salah",
+      "back": "Prayer five times a day"
+    },
+    {
+      "front": "Zakah",
+      "back": "Giving 2.5% of savings to those in need"
+    },
+    {
+      "front": "Sawm",
+      "back": "Fasting during the month of Ramadan"
+    },
+    {
+      "front": "Hajj",
+      "back": "Pilgrimage to Makkah, at least once if able"
+    },
+    {
+      "front": "Holy book of Islam",
+      "back": "The Qur’an"
+    },
+    {
+      "front": "Final prophet in Islam",
+      "back": "Muhammad"
+    },
+    {
+      "front": "Akhirah",
+      "back": "Life after death"
+    },
+    {
+      "front": "Why did Sunni and Shi’a Muslims divide?",
+      "back": "Disagreement over who should lead after Muhammad"
+    },
+    {
+      "front": "Six articles of faith (Sunni)",
+      "back": "Tawhid, angels, holy books, prophets, the afterlife and predestination"
+    }
+  ]
+}

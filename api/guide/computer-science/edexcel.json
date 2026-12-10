@@ -1,0 +1,63 @@
+{
+  "subject": "Computer Science",
+  "board": "Edexcel (Pearson)",
+  "papers": "Paper 1 (Principles of computer science): 1h 30m, 75 marks. Paper 2 (Application of computational thinking): 2h, 75 marks, on screen, writing and fixing Python code.",
+  "common": [
+    {
+      "type": "Binary and hexadecimal",
+      "marks": "1–2",
+      "looksLike": "Convert between binary, denary and hex, or add binary numbers.",
+      "tip": "Write the place values (128, 64, 32…) above the digits every time."
+    },
+    {
+      "type": "Logic and truth tables",
+      "marks": "2–4",
+      "looksLike": "Complete a truth table or draw a circuit for AND, OR and NOT.",
+      "tip": "List inputs in binary order: 00, 01, 10, 11."
+    },
+    {
+      "type": "Trace tables",
+      "marks": "3–6",
+      "looksLike": "Follow an algorithm line by line and record each variable.",
+      "tip": "Add a new row only when a value changes."
+    },
+    {
+      "type": "Write an algorithm or program",
+      "marks": "4–8",
+      "looksLike": "Write code or pseudocode, e.g. to validate an input or total a list.",
+      "tip": "Use meaningful names, and indent loops and if-statements."
+    },
+    {
+      "type": "Searching and sorting",
+      "marks": "2–4",
+      "looksLike": "Show the steps of a binary search, bubble sort or merge sort.",
+      "tip": "Binary search only works on sorted data. Show each pass."
+    },
+    {
+      "type": "Networks and security",
+      "marks": "2–6",
+      "looksLike": "Explain protocols and topologies, or how to protect against threats such as phishing.",
+      "tip": "Name the threat, then give a specific way to prevent it."
+    },
+    {
+      "type": "Complete or fix a program on screen (Paper 2)",
+      "marks": "varies",
+      "looksLike": "Fill in missing code, fix errors, or write a program in Python.",
+      "tip": "Run your code often and test it with normal, boundary and invalid data."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "File size calculations",
+      "marks": "2–3",
+      "looksLike": "Sound: sample rate × bit depth × seconds. Images: width × height × colour depth.",
+      "tip": "Your answer is in bits; divide by 8 for bytes."
+    },
+    {
+      "type": "Ethical, legal and environmental impact",
+      "marks": "6–8",
+      "looksLike": "Discuss the effects of a technology, e.g. self-driving cars.",
+      "tip": "Cover ethics, law and the environment, with both sides."
+    }
+  ]
+}

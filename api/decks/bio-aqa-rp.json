@@ -1,0 +1,54 @@
+{
+  "id": "bio-aqa-rp",
+  "subject": "Biology",
+  "boards": [
+    "AQA"
+  ],
+  "name": "Biology: AQA required practicals",
+  "cards": [
+    {
+      "front": "RP1 Microscopy",
+      "back": "Observe, draw and label cells with a light microscope; calculate magnification"
+    },
+    {
+      "front": "RP2 Microbiology (Biology only)",
+      "back": "Effect of antiseptics or antibiotics on bacterial growth, using clear zones"
+    },
+    {
+      "front": "RP3 Osmosis",
+      "back": "Effect of salt or sugar solutions on the mass of plant tissue, e.g. potato"
+    },
+    {
+      "front": "RP4 Food tests",
+      "back": "Test for starch, sugars, protein and lipids"
+    },
+    {
+      "front": "RP5 Enzymes",
+      "back": "Effect of pH on the rate at which amylase breaks down starch"
+    },
+    {
+      "front": "RP6 Photosynthesis",
+      "back": "Effect of light intensity on the rate of photosynthesis, e.g. pondweed"
+    },
+    {
+      "front": "RP7 Reaction time",
+      "back": "Effect of a factor on human reaction time, e.g. ruler drop"
+    },
+    {
+      "front": "RP8 Plant responses (Biology only)",
+      "back": "Effect of light or gravity on the growth of seedlings"
+    },
+    {
+      "front": "RP9 Field investigations",
+      "back": "Quadrats and transects to measure population size and distribution"
+    },
+    {
+      "front": "RP10 Decay (Biology only)",
+      "back": "Effect of temperature on how fast milk decays, measured by pH change"
+    },
+    {
+      "front": "Food test results",
+      "back": "Iodine turns blue-black (starch); Benedict’s turns brick red when heated (sugar); Biuret turns purple (protein); Sudan III gives a red layer (lipid)"
+    }
+  ]
+}

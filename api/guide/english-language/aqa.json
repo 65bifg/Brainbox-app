@@ -1,0 +1,69 @@
+{
+  "subject": "English Language",
+  "board": "AQA",
+  "papers": "Paper 1 (Explorations in creative reading and writing) and Paper 2 (Writers’ viewpoints and perspectives): 1h 45m and 80 marks each. Section A is reading (40 marks) and Section B is writing (40 marks).",
+  "common": [
+    {
+      "type": "List four things (P1 Q1)",
+      "marks": "4",
+      "looksLike": "Pick out four facts from a set part of the text.",
+      "tip": "Only use the lines named. About 5 minutes."
+    },
+    {
+      "type": "True statements (P2 Q1)",
+      "marks": "4",
+      "looksLike": "Shade four true statements about a source.",
+      "tip": "Check each statement against the exact lines."
+    },
+    {
+      "type": "Language analysis (P1 Q2)",
+      "marks": "8",
+      "looksLike": "How does the writer use language to describe…?",
+      "tip": "Quote short phrases, name the technique and zoom in on single words."
+    },
+    {
+      "type": "Structure (P1 Q3)",
+      "marks": "8",
+      "looksLike": "How has the writer structured the text to interest you as a reader?",
+      "tip": "Track the focus from beginning to end and explain each shift."
+    },
+    {
+      "type": "Evaluate a statement (P1 Q4)",
+      "marks": "20",
+      "looksLike": "A student said… To what extent do you agree?",
+      "tip": "Give your view, back it with quotes and explain the methods behind it."
+    },
+    {
+      "type": "Creative writing (P1 Q5)",
+      "marks": "40",
+      "looksLike": "Write a description, often from a picture, or a story.",
+      "tip": "Plan for 5 minutes. Vary sentence openings and give it a clear shape."
+    },
+    {
+      "type": "Viewpoint writing (P2 Q5)",
+      "marks": "40",
+      "looksLike": "Write an article, letter or speech giving your view on a statement.",
+      "tip": "Match the form and audience, and build a reasoned argument."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Summary of differences (P2 Q2)",
+      "marks": "8",
+      "looksLike": "Summarise the differences between two people, places or experiences across both sources.",
+      "tip": "Make inferences about both texts. Focus on what, not on language."
+    },
+    {
+      "type": "Language in one source (P2 Q3)",
+      "marks": "12",
+      "looksLike": "How does the writer use language to… in one source, which may be from the 19th century.",
+      "tip": "Work out unfamiliar old words from context."
+    },
+    {
+      "type": "Compare perspectives (P2 Q4)",
+      "marks": "16",
+      "looksLike": "Compare how the two writers convey their different perspectives on…",
+      "tip": "Compare throughout with \"whereas\" and \"similarly\", covering views and methods."
+    }
+  ]
+}

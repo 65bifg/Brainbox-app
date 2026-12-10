@@ -1,0 +1,28 @@
+{
+  "name": "Brainbox API (static)",
+  "files": [
+    "boards.json",
+    "subjects.json",
+    "decks.json",
+    "decks-full.json",
+    "decks/{id}.json",
+    "guide/{subject}/{aqa|edexcel|ocr}.json"
+  ],
+  "subjects": {
+    "Maths": "maths",
+    "English Language": "english-language",
+    "English Literature": "english-literature",
+    "Biology": "biology",
+    "Chemistry": "chemistry",
+    "Physics": "physics",
+    "Combined Science": "combined-science",
+    "Computer Science": "computer-science",
+    "History": "history",
+    "Geography": "geography",
+    "Religious Studies": "religious-studies",
+    "French": "french",
+    "Spanish": "spanish",
+    "German": "german",
+    "Business": "business"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "subject": "Religious Studies",
+  "board": "Edexcel (Pearson)",
+  "papers": "Edexcel Religious Studies B: two papers, 1h 45m each. Each question has parts (a) 3 marks, (b) 4 marks, (c) 5 marks and (d) 12 marks, with SPaG on some (d) parts.",
+  "common": [
+    {
+      "type": "Outline three (a)",
+      "marks": "3",
+      "looksLike": "Outline three beliefs or ways…",
+      "tip": "Three separate short sentences."
+    },
+    {
+      "type": "Explain two (b)",
+      "marks": "4",
+      "looksLike": "Explain two reasons or ways…",
+      "tip": "Two points, each developed."
+    },
+    {
+      "type": "Explain two with a source of wisdom (c)",
+      "marks": "5",
+      "looksLike": "Explain two… referring to a source of wisdom and authority.",
+      "tip": "Two developed points plus one accurate source."
+    },
+    {
+      "type": "Evaluate a statement (d)",
+      "marks": "12 (+3 SPaG on some)",
+      "looksLike": "Evaluate the statement, considering arguments for and against.",
+      "tip": "Cover different viewpoints and end with a justified conclusion."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Different viewpoints in (d)",
+      "marks": "in 12-markers",
+      "looksLike": "Some (d) questions ask for different Christian views or non-religious views.",
+      "tip": "Read the bullet points under the question and cover each one."
+    }
+  ]
+}

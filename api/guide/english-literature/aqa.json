@@ -1,0 +1,45 @@
+{
+  "subject": "English Literature",
+  "board": "AQA",
+  "papers": "Paper 1 (Shakespeare and the 19th-century novel): 1h 45m, 64 marks. Paper 2 (Modern texts and poetry): 2h 15m, 96 marks. Closed book.",
+  "common": [
+    {
+      "type": "Shakespeare: extract to whole play",
+      "marks": "30 + 4 SPaG",
+      "looksLike": "Starting with this extract, explore how Shakespeare presents…",
+      "tip": "Spend about a third on the extract, then move across the play."
+    },
+    {
+      "type": "19th-century novel: extract to whole",
+      "marks": "30",
+      "looksLike": "Starting with this extract, explore how the writer presents…",
+      "tip": "Link the theme to context, e.g. Victorian poverty in A Christmas Carol."
+    },
+    {
+      "type": "Modern text essay",
+      "marks": "30 + 4 SPaG",
+      "looksLike": "Choose one of two essay questions on your modern play or novel. No extract.",
+      "tip": "Learn short quotes for each main character and theme."
+    },
+    {
+      "type": "Anthology poetry comparison",
+      "marks": "30",
+      "looksLike": "Compare how poets present… in a named poem and one other from your cluster.",
+      "tip": "Choose a second poem with a clear link and compare throughout."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Unseen poem",
+      "marks": "24",
+      "looksLike": "How does the poet present… in one poem you have not seen before?",
+      "tip": "Read it twice and focus on how it changes from start to end."
+    },
+    {
+      "type": "Compare two unseen poems",
+      "marks": "8",
+      "looksLike": "Compare the methods the poets use to present…",
+      "tip": "Only 8 marks: two or three focused comparisons of methods."
+    }
+  ]
+}

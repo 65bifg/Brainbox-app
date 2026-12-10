@@ -1,0 +1,68 @@
+{
+  "id": "phys-eq",
+  "subject": "Physics",
+  "boards": "all",
+  "name": "Physics: key equations",
+  "cards": [
+    {
+      "front": "Speed",
+      "back": "distance ÷ time"
+    },
+    {
+      "front": "Acceleration",
+      "back": "change in velocity ÷ time"
+    },
+    {
+      "front": "Resultant force",
+      "back": "mass × acceleration (F = ma)"
+    },
+    {
+      "front": "Weight",
+      "back": "mass × gravitational field strength (W = mg)"
+    },
+    {
+      "front": "Work done",
+      "back": "force × distance"
+    },
+    {
+      "front": "Kinetic energy",
+      "back": "½ × mass × speed²"
+    },
+    {
+      "front": "Gravitational potential energy",
+      "back": "mass × gravitational field strength × height"
+    },
+    {
+      "front": "Power",
+      "back": "energy transferred ÷ time"
+    },
+    {
+      "front": "Efficiency",
+      "back": "useful output ÷ total input (× 100 for a percentage)"
+    },
+    {
+      "front": "Charge",
+      "back": "current × time (Q = It)"
+    },
+    {
+      "front": "Potential difference",
+      "back": "current × resistance (V = IR)"
+    },
+    {
+      "front": "Electrical power",
+      "back": "current × potential difference (P = IV)"
+    },
+    {
+      "front": "Density",
+      "back": "mass ÷ volume"
+    },
+    {
+      "front": "Wave speed",
+      "back": "frequency × wavelength"
+    },
+    {
+      "front": "Momentum",
+      "back": "mass × velocity"
+    }
+  ]
+}

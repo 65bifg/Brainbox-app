@@ -1,0 +1,56 @@
+{
+  "id": "carol",
+  "subject": "English Literature",
+  "boards": "all",
+  "name": "A Christmas Carol: plot and context",
+  "cards": [
+    {
+      "front": "When was A Christmas Carol published?",
+      "back": "1843"
+    },
+    {
+      "front": "Who visits Scrooge first?",
+      "back": "Jacob Marley’s ghost, his dead business partner"
+    },
+    {
+      "front": "Which three spirits follow?",
+      "back": "The Ghosts of Christmas Past, Present and Yet to Come"
+    },
+    {
+      "front": "Who is Scrooge’s clerk?",
+      "back": "Bob Cratchit"
+    },
+    {
+      "front": "Which Cratchit child is ill?",
+      "back": "Tiny Tim"
+    },
+    {
+      "front": "Who are the two children under the Ghost of Christmas Present’s robe?",
+      "back": "Ignorance and Want"
+    },
+    {
+      "front": "What does Scrooge ask the charity collectors in Stave 1?",
+      "back": "\"Are there no prisons?\" and \"the Union workhouses?\""
+    },
+    {
+      "front": "What does Scrooge see at the end of Stave 4?",
+      "back": "His own neglected grave"
+    },
+    {
+      "front": "Who is Fred?",
+      "back": "Scrooge’s cheerful nephew, who invites him to Christmas dinner"
+    },
+    {
+      "front": "What does Scrooge send the Cratchits?",
+      "back": "A prize turkey"
+    },
+    {
+      "front": "What was the 1834 Poor Law?",
+      "back": "A law making poor people enter workhouses to get help"
+    },
+    {
+      "front": "Dickens’s main message",
+      "back": "The rich have a social responsibility to help the poor"
+    }
+  ]
+}

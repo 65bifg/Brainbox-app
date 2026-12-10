@@ -1,0 +1,87 @@
+{
+  "subject": "History",
+  "board": "Edexcel (Pearson)",
+  "papers": "Paper 1 (Thematic study and historic environment): 1h 20m. Paper 2 (Period study and British depth study): 1h 50m. Paper 3 (Modern depth study): 1h 30m. Updated from summer 2025: some 4-mark and 8-mark questions are now split into two parts.",
+  "common": [
+    {
+      "type": "Describe one feature",
+      "marks": "2 each",
+      "looksLike": "Two separate 2-mark parts, each asking for one feature.",
+      "tip": "Give the feature plus one supporting detail."
+    },
+    {
+      "type": "Explain why",
+      "marks": "12",
+      "looksLike": "Explain why… with two stimulus points.",
+      "tip": "Use the stimulus points and add an idea of your own."
+    },
+    {
+      "type": "How far do you agree",
+      "marks": "16 (+4 SPaG on Paper 1)",
+      "looksLike": "A statement with two stimulus points.",
+      "tip": "Write both sides, then a judgement that weighs them."
+    },
+    {
+      "type": "How useful are Sources A and B",
+      "marks": "8",
+      "looksLike": "On Paper 1 (historic environment) and Paper 3.",
+      "tip": "Use content, nature, origin and purpose for each source."
+    },
+    {
+      "type": "Explain one consequence (period study)",
+      "marks": "4 each",
+      "looksLike": "Two separate 4-mark parts, each asking for one consequence.",
+      "tip": "Name the consequence and explain how it followed."
+    },
+    {
+      "type": "Narrative account (period study)",
+      "marks": "8",
+      "looksLike": "Write a narrative account analysing… with two stimulus points.",
+      "tip": "Put events in order and explain the links between them."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Follow up a source",
+      "marks": "4",
+      "looksLike": "How could you follow up Source A? Fill in a table: detail, question, type of source, how it helps.",
+      "tip": "Choose a realistic source, e.g. newspapers or government records."
+    },
+    {
+      "type": "Explain one similarity or difference",
+      "marks": "4",
+      "looksLike": "Explain one way in which X was similar to (or different from) Y.",
+      "tip": "Give evidence from both periods."
+    },
+    {
+      "type": "The importance of… (period study)",
+      "marks": "16",
+      "looksLike": "Explain two of three options about the importance of an event.",
+      "tip": "Show how the event shaped what happened next."
+    },
+    {
+      "type": "Infer two things from Source A",
+      "marks": "4",
+      "looksLike": "Give two inferences with supporting details.",
+      "tip": "An inference is a judgement, not a quote or description."
+    },
+    {
+      "type": "Main difference between interpretations",
+      "marks": "4",
+      "looksLike": "What is the main difference between the views?",
+      "tip": "Summarise each overall view, not small details."
+    },
+    {
+      "type": "Why the interpretations differ",
+      "marks": "4",
+      "looksLike": "Suggest one reason why Interpretations 1 and 2 give different views.",
+      "tip": "Use the sources provided or each interpretation’s focus."
+    },
+    {
+      "type": "How far do you agree with Interpretation 2",
+      "marks": "16 + 4 SPaG",
+      "looksLike": "The biggest question on Paper 3.",
+      "tip": "Stay focused on the interpretations, not just your own view."
+    }
+  ]
+}

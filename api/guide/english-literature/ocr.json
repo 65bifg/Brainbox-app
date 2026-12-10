@@ -1,0 +1,51 @@
+{
+  "subject": "English Literature",
+  "board": "OCR",
+  "papers": "Component 01 (Exploring modern and literary heritage texts) and Component 02 (Exploring poetry and Shakespeare): 2h and 80 marks each. Closed book.",
+  "common": [
+    {
+      "type": "Modern text vs unseen extract (01, part a)",
+      "marks": "20",
+      "looksLike": "Compare an extract from your modern text with an unseen extract of the same genre.",
+      "tip": "Find the link first, then compare methods both ways."
+    },
+    {
+      "type": "Modern text: related question (01, part b)",
+      "marks": "20",
+      "looksLike": "Explore a related theme or character elsewhere in your text.",
+      "tip": "Use other moments from the text, not the extract."
+    },
+    {
+      "type": "19th-century prose (01)",
+      "marks": "40",
+      "looksLike": "Choose an extract-based question or a discursive essay.",
+      "tip": "Pick the option where you know the most quotes."
+    },
+    {
+      "type": "Poetry: studied vs unseen poem (02, part a)",
+      "marks": "20",
+      "looksLike": "Compare a poem from your cluster with an unseen poem.",
+      "tip": "Give both poems equal time."
+    },
+    {
+      "type": "Poetry: one more poem (02, part b)",
+      "marks": "20",
+      "looksLike": "Explore the theme in one other poem from your cluster.",
+      "tip": "Choose a poem you can quote from memory."
+    },
+    {
+      "type": "Shakespeare (02)",
+      "marks": "40",
+      "looksLike": "Choose an extract-based question or a discursive essay.",
+      "tip": "Track how the character or theme develops across the play."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Discursive essay with no extract",
+      "marks": "40",
+      "looksLike": "A whole-text question with nothing printed to work from.",
+      "tip": "Learn quotes from the beginning, middle and end so you can range across the text."
+    }
+  ]
+}

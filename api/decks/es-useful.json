@@ -1,0 +1,56 @@
+{
+  "id": "es-useful",
+  "subject": "Spanish",
+  "boards": "all",
+  "name": "Spanish: useful words and phrases",
+  "cards": [
+    {
+      "front": "sin embargo",
+      "back": "however"
+    },
+    {
+      "front": "además",
+      "back": "also, furthermore"
+    },
+    {
+      "front": "por eso",
+      "back": "that’s why, therefore"
+    },
+    {
+      "front": "me gustaría",
+      "back": "I would like"
+    },
+    {
+      "front": "hace buen tiempo",
+      "back": "the weather is nice"
+    },
+    {
+      "front": "el año pasado",
+      "back": "last year"
+    },
+    {
+      "front": "el fin de semana",
+      "back": "the weekend"
+    },
+    {
+      "front": "aburrido",
+      "back": "boring"
+    },
+    {
+      "front": "divertido",
+      "back": "fun"
+    },
+    {
+      "front": "tengo que",
+      "back": "I have to"
+    },
+    {
+      "front": "voy a + infinitive",
+      "back": "I am going to… (near future)"
+    },
+    {
+      "front": "ayer",
+      "back": "yesterday"
+    }
+  ]
+}

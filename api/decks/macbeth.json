@@ -1,0 +1,56 @@
+{
+  "id": "macbeth",
+  "subject": "English Literature",
+  "boards": "all",
+  "name": "Macbeth: plot and context",
+  "cards": [
+    {
+      "front": "Who appear in the opening scene?",
+      "back": "The three witches"
+    },
+    {
+      "front": "What do the witches predict for Macbeth?",
+      "back": "That he will be Thane of Cawdor and then king"
+    },
+    {
+      "front": "What do the witches predict for Banquo?",
+      "back": "His descendants will be kings, though he will not be"
+    },
+    {
+      "front": "Who says \"look like th’innocent flower, / But be the serpent under’t\"?",
+      "back": "Lady Macbeth, to Macbeth (Act 1 Scene 5)"
+    },
+    {
+      "front": "Which king does Macbeth murder?",
+      "back": "King Duncan, at Macbeth’s castle"
+    },
+    {
+      "front": "Whose ghost appears at the banquet?",
+      "back": "Banquo’s"
+    },
+    {
+      "front": "Whose family does Macbeth have killed?",
+      "back": "Macduff’s wife and children"
+    },
+    {
+      "front": "What does Lady Macbeth try to wash off while sleepwalking?",
+      "back": "Imagined blood: \"Out, damned spot!\""
+    },
+    {
+      "front": "Why can Macduff defeat Macbeth despite the prophecy?",
+      "back": "He was \"from his mother’s womb untimely ripp’d\", so not \"of woman born\""
+    },
+    {
+      "front": "Who becomes king at the end?",
+      "back": "Malcolm, Duncan’s son"
+    },
+    {
+      "front": "Which king was on the throne when Macbeth was first performed?",
+      "back": "James I, who wrote about witchcraft and claimed descent from Banquo"
+    },
+    {
+      "front": "Key themes",
+      "back": "Ambition, guilt, the supernatural, kingship and the natural order"
+    }
+  ]
+}

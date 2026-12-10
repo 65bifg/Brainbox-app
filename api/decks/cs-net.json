@@ -1,0 +1,56 @@
+{
+  "id": "cs-net",
+  "subject": "Computer Science",
+  "boards": "all",
+  "name": "Computer Science: networks and security",
+  "cards": [
+    {
+      "front": "LAN vs WAN",
+      "back": "A LAN covers a small area; a WAN covers a large geographical area"
+    },
+    {
+      "front": "Star topology",
+      "back": "Every device connects to a central switch"
+    },
+    {
+      "front": "What does a router do?",
+      "back": "Forwards packets of data between networks"
+    },
+    {
+      "front": "What is a protocol?",
+      "back": "A set of rules for how data is sent"
+    },
+    {
+      "front": "HTTPS",
+      "back": "The secure, encrypted version of HTTP"
+    },
+    {
+      "front": "IP address vs MAC address",
+      "back": "IP identifies a device on a network and can change; MAC is a fixed hardware address"
+    },
+    {
+      "front": "Phishing",
+      "back": "Fake emails or sites that trick people into giving personal details"
+    },
+    {
+      "front": "SQL injection",
+      "back": "Typing malicious code into an input box to access a database"
+    },
+    {
+      "front": "Brute-force attack",
+      "back": "Trying many passwords until one works"
+    },
+    {
+      "front": "Firewall",
+      "back": "Monitors and blocks unauthorised network traffic"
+    },
+    {
+      "front": "Encryption",
+      "back": "Scrambles data so only someone with the key can read it"
+    },
+    {
+      "front": "Social engineering",
+      "back": "Manipulating people into giving away information"
+    }
+  ]
+}

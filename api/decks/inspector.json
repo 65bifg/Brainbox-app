@@ -1,0 +1,56 @@
+{
+  "id": "inspector",
+  "subject": "English Literature",
+  "boards": "all",
+  "name": "An Inspector Calls: plot and context",
+  "cards": [
+    {
+      "front": "Who wrote An Inspector Calls and when was it first performed?",
+      "back": "J.B. Priestley; first performed in 1945"
+    },
+    {
+      "front": "When and where is it set?",
+      "back": "1912, in Brumley, an industrial town in the Midlands"
+    },
+    {
+      "front": "Whose death does the Inspector investigate?",
+      "back": "Eva Smith, who also used the name Daisy Renton"
+    },
+    {
+      "front": "Why did Mr Birling sack Eva?",
+      "back": "She helped lead a strike for higher wages at his factory"
+    },
+    {
+      "front": "What did Sheila do?",
+      "back": "Got Eva sacked from Milwards shop out of jealousy"
+    },
+    {
+      "front": "How was Gerald involved?",
+      "back": "He had an affair with her as Daisy Renton, then ended it"
+    },
+    {
+      "front": "What did Mrs Birling do?",
+      "back": "Persuaded her charity committee to refuse Eva help"
+    },
+    {
+      "front": "How was Eric involved?",
+      "back": "He got her pregnant and gave her stolen money"
+    },
+    {
+      "front": "What is the Inspector’s name?",
+      "back": "Inspector Goole"
+    },
+    {
+      "front": "What happens at the very end?",
+      "back": "A phone call says a girl has died and an inspector is on his way"
+    },
+    {
+      "front": "Who changes and who does not?",
+      "back": "Sheila and Eric accept responsibility; Mr and Mrs Birling do not"
+    },
+    {
+      "front": "Priestley’s main message",
+      "back": "We are all responsible for each other (social responsibility)"
+    }
+  ]
+}

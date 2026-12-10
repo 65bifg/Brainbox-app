@@ -1,0 +1,64 @@
+{
+  "id": "maths-higher",
+  "subject": "Maths",
+  "boards": "all",
+  "name": "Maths: Higher formulas and facts",
+  "cards": [
+    {
+      "front": "Sine rule",
+      "back": "a ÷ sin A = b ÷ sin B = c ÷ sin C"
+    },
+    {
+      "front": "Cosine rule",
+      "back": "a² = b² + c² − 2bc cos A"
+    },
+    {
+      "front": "Area of a triangle using sine",
+      "back": "½ab sin C"
+    },
+    {
+      "front": "Volume of a sphere",
+      "back": "⁴⁄₃πr³"
+    },
+    {
+      "front": "Surface area of a sphere",
+      "back": "4πr²"
+    },
+    {
+      "front": "Volume of a cone",
+      "back": "⅓πr²h"
+    },
+    {
+      "front": "Volume of a pyramid",
+      "back": "⅓ × base area × height"
+    },
+    {
+      "front": "Compound interest",
+      "back": "P × (1 + r ÷ 100)ⁿ"
+    },
+    {
+      "front": "Angle in a semicircle",
+      "back": "90°"
+    },
+    {
+      "front": "Angle at the centre of a circle",
+      "back": "Twice the angle at the circumference from the same arc"
+    },
+    {
+      "front": "Opposite angles in a cyclic quadrilateral",
+      "back": "Add up to 180°"
+    },
+    {
+      "front": "Equation of a circle centred at the origin",
+      "back": "x² + y² = r²"
+    },
+    {
+      "front": "Exterior angles of any polygon add up to",
+      "back": "360°"
+    },
+    {
+      "front": "Gradients of perpendicular lines",
+      "back": "Multiply to give −1"
+    }
+  ]
+}

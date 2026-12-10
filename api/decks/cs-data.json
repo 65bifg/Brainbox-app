@@ -1,0 +1,56 @@
+{
+  "id": "cs-data",
+  "subject": "Computer Science",
+  "boards": "all",
+  "name": "Computer Science: data representation",
+  "cards": [
+    {
+      "front": "Bits in a byte",
+      "back": "8"
+    },
+    {
+      "front": "Bits in a nibble",
+      "back": "4"
+    },
+    {
+      "front": "Kilobyte vs kibibyte",
+      "back": "Kilobyte = 1000 bytes; kibibyte = 1024 bytes. Check which your board uses"
+    },
+    {
+      "front": "Binary 1010 in denary",
+      "back": "10"
+    },
+    {
+      "front": "Denary 255 in hexadecimal",
+      "back": "FF"
+    },
+    {
+      "front": "Hex digit for 12",
+      "back": "C"
+    },
+    {
+      "front": "Largest number in 8 unsigned bits",
+      "back": "255"
+    },
+    {
+      "front": "ASCII vs Unicode",
+      "back": "ASCII uses 7 bits (128 characters); Unicode uses more bits to cover many languages and emoji"
+    },
+    {
+      "front": "Image file size (bits)",
+      "back": "width × height × colour depth"
+    },
+    {
+      "front": "Sound file size (bits)",
+      "back": "sample rate × bit depth × length in seconds"
+    },
+    {
+      "front": "Overflow",
+      "back": "When a result is too big for the bits available"
+    },
+    {
+      "front": "Logical shift left by one place",
+      "back": "Multiplies an unsigned binary number by 2"
+    }
+  ]
+}

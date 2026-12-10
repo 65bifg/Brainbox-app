@@ -1,0 +1,44 @@
+{
+  "id": "geo-tect",
+  "subject": "Geography",
+  "boards": "all",
+  "name": "Geography: tectonic hazards",
+  "cards": [
+    {
+      "front": "Constructive plate margin",
+      "back": "Plates move apart and magma rises, e.g. the Mid-Atlantic Ridge"
+    },
+    {
+      "front": "Destructive plate margin",
+      "back": "An oceanic plate sinks under a continental plate: explosive volcanoes and earthquakes"
+    },
+    {
+      "front": "Conservative plate margin",
+      "back": "Plates slide past each other: earthquakes but no volcanoes"
+    },
+    {
+      "front": "Why live near volcanoes?",
+      "back": "Fertile soil, geothermal energy, tourism and minerals"
+    },
+    {
+      "front": "Primary vs secondary effects",
+      "back": "Primary: direct damage. Secondary: later knock-on effects, e.g. fires or disease"
+    },
+    {
+      "front": "Ways to reduce the risk",
+      "back": "Monitoring, prediction, protection and planning"
+    },
+    {
+      "front": "Earthquake-resistant buildings",
+      "back": "Cross-bracing, rubber shock absorbers and counterweights"
+    },
+    {
+      "front": "Hotspot",
+      "back": "Volcanic activity away from plate margins, e.g. Hawaii"
+    },
+    {
+      "front": "Why are effects often worse in lower-income countries?",
+      "back": "Weaker buildings and fewer resources for emergency response"
+    }
+  ]
+}

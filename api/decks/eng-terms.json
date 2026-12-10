@@ -1,0 +1,56 @@
+{
+  "id": "eng-terms",
+  "subject": "English Language",
+  "boards": "all",
+  "name": "English: language and structure terms",
+  "cards": [
+    {
+      "front": "Simile",
+      "back": "A comparison using \"like\" or \"as\""
+    },
+    {
+      "front": "Metaphor",
+      "back": "Saying something is something else"
+    },
+    {
+      "front": "Personification",
+      "back": "Giving human qualities to something non-human"
+    },
+    {
+      "front": "Pathetic fallacy",
+      "back": "Weather or setting that mirrors a mood"
+    },
+    {
+      "front": "Juxtaposition",
+      "back": "Placing contrasting ideas side by side"
+    },
+    {
+      "front": "Foreshadowing",
+      "back": "Hinting at something that happens later"
+    },
+    {
+      "front": "Cyclical structure",
+      "back": "The ending returns to the beginning"
+    },
+    {
+      "front": "Sibilance",
+      "back": "Repeated \"s\" sounds"
+    },
+    {
+      "front": "Rhetorical question",
+      "back": "A question asked for effect, not for an answer"
+    },
+    {
+      "front": "Anaphora",
+      "back": "Repeating a word or phrase at the start of clauses or sentences"
+    },
+    {
+      "front": "Semantic field",
+      "back": "A group of words linked by one topic"
+    },
+    {
+      "front": "Shift in focus",
+      "back": "A structural change, e.g. from setting to a character"
+    }
+  ]
+}

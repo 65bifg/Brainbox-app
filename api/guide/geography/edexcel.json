@@ -1,0 +1,45 @@
+{
+  "subject": "Geography",
+  "board": "Edexcel (Pearson)",
+  "papers": "Edexcel Geography B. Paper 1 (Global geographical issues) and Paper 2 (UK geographical issues, with fieldwork): 1h 30m and 94 marks each, including 4 SPaG. Paper 3 (Making geographical decisions): 1h 30m, 64 marks, including 4 SPaG.",
+  "common": [
+    {
+      "type": "Multiple choice and short answers",
+      "marks": "1–2",
+      "looksLike": "Identify, define, or complete a graph.",
+      "tip": "Read the axes carefully."
+    },
+    {
+      "type": "Explain one or two",
+      "marks": "2–4",
+      "looksLike": "Explain one reason why… (2 marks) or two ways… (4 marks).",
+      "tip": "Develop one point; don’t list two different ones for a single-reason question."
+    },
+    {
+      "type": "Calculations",
+      "marks": "1–2",
+      "looksLike": "Percentages, means, ranges or rates of change.",
+      "tip": "Show working and give units."
+    },
+    {
+      "type": "8-mark assess or evaluate",
+      "marks": "8",
+      "looksLike": "Assess or evaluate using a named example or figures.",
+      "tip": "Weigh up and finish with a judgement."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "12-mark decision (Paper 3)",
+      "marks": "12 (+4 SPaG)",
+      "looksLike": "Select an option from the resource booklet and justify it.",
+      "tip": "Use evidence from the booklet and explain why other options are weaker."
+    },
+    {
+      "type": "Fieldwork questions (Paper 2)",
+      "marks": "up to 8",
+      "looksLike": "Questions on your fieldwork and data you are given.",
+      "tip": "Learn your methods and their limitations."
+    }
+  ]
+}

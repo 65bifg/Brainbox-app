@@ -1,0 +1,63 @@
+{
+  "subject": "German",
+  "board": "AQA",
+  "papers": "AQA French, German or Spanish (new format, first exams 2026): Listening, Speaking, Reading and Writing, 25% each. Foundation or Higher tier.",
+  "common": [
+    {
+      "type": "Listening comprehension",
+      "marks": "32–40",
+      "looksLike": "Questions in English, answered in English or by ticking.",
+      "tip": "Use the reading time to underline key words."
+    },
+    {
+      "type": "Reading comprehension",
+      "marks": "40",
+      "looksLike": "Questions in English, answered in English or by ticking.",
+      "tip": "Watch for negatives and time words."
+    },
+    {
+      "type": "Translation into English (Reading)",
+      "marks": "10",
+      "looksLike": "At least 35 words (Foundation) or 50 words (Higher).",
+      "tip": "Translate every word, then make it sound natural."
+    },
+    {
+      "type": "Translation into the language (Writing)",
+      "marks": "10",
+      "looksLike": "Short sentences into the language.",
+      "tip": "Check verb endings, agreements and tenses."
+    },
+    {
+      "type": "Role-play and photo card (Speaking)",
+      "marks": "10 + 25",
+      "looksLike": "Respond to prompts, then talk about photos and have a conversation.",
+      "tip": "Give opinions with reasons and use more than one tense."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Dictation (Listening)",
+      "marks": "8 or 10",
+      "looksLike": "Write down short sentences you hear in the language.",
+      "tip": "Practise how sounds are spelled, including silent letters."
+    },
+    {
+      "type": "Reading aloud (Speaking)",
+      "marks": "15",
+      "looksLike": "Read a short text aloud, then answer questions on its theme.",
+      "tip": "Practise pronunciation out loud, not just in your head."
+    },
+    {
+      "type": "Grammar tasks (Foundation Writing)",
+      "marks": "5",
+      "looksLike": "Choose the right form of a word in five short sentences.",
+      "tip": "Check gender, agreement and verb endings."
+    },
+    {
+      "type": "Open-ended writing (Higher Writing)",
+      "marks": "25",
+      "looksLike": "About 150 words responding to two bullet points.",
+      "tip": "Plan to use past, present and future, with justified opinions."
+    }
+  ]
+}

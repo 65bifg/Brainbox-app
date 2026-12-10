@@ -1,0 +1,87 @@
+{
+  "subject": "Biology",
+  "board": "OCR",
+  "papers": "Gateway separate sciences: two papers per science, 1h 45m and 90 marks each, starting with 15 marks of multiple choice. Gateway Combined Science A: six papers, 1h 10m and 60 marks each. Practicals are grouped into Practical Activity Groups (PAGs).",
+  "common": [
+    {
+      "type": "Multiple choice (Section A)",
+      "marks": "1 each",
+      "looksLike": "Fifteen 1-mark questions at the start of each separate-science paper.",
+      "tip": "Spend no more than about 30 minutes. Work out the answer before reading the options."
+    },
+    {
+      "type": "Recall and describe",
+      "marks": "1–3",
+      "looksLike": "Name, state or describe a structure, process or definition.",
+      "tip": "Use specification key words. One mark usually means one point."
+    },
+    {
+      "type": "Explain",
+      "marks": "2–4",
+      "looksLike": "Explain why something happens, e.g. why enzymes stop working at high temperatures.",
+      "tip": "Link ideas with \"because\" or \"so\". A list of facts rarely gets full marks."
+    },
+    {
+      "type": "Calculations",
+      "marks": "2–5",
+      "looksLike": "Use an equation, e.g. magnification, speed or moles. Physics often needs rearranging.",
+      "tip": "Write the equation, substitute, then give the units."
+    },
+    {
+      "type": "Graphs and data",
+      "marks": "2–4",
+      "looksLike": "Read a graph or table, describe a trend or calculate a mean.",
+      "tip": "Quote numbers with units when you describe a trend."
+    },
+    {
+      "type": "Practical method questions",
+      "marks": "2–6",
+      "looksLike": "Describe how to carry out a set practical, or name its variables.",
+      "tip": "Learn the independent, dependent and control variables for every practical."
+    },
+    {
+      "type": "6-mark extended response",
+      "marks": "6",
+      "looksLike": "A longer answer marked in levels, often a method or a process.",
+      "tip": "Plan four to six linked points and write them in a logical order."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Evaluate a method",
+      "marks": "3–6",
+      "looksLike": "Suggest improvements, or comment on how repeatable or valid the results are.",
+      "tip": "Ask: is it a fair test, were there repeats, is the range wide enough?"
+    },
+    {
+      "type": "Unfamiliar contexts",
+      "marks": "2–6",
+      "looksLike": "Apply what you know to a situation you have not studied.",
+      "tip": "Find the science idea hidden in the context, then answer as normal."
+    },
+    {
+      "type": "Synoptic links",
+      "marks": "4–6",
+      "looksLike": "Questions that join topics, e.g. respiration, exercise and heart rate.",
+      "tip": "Practise linking topics when you revise."
+    },
+    {
+      "type": "Uncertainty and anomalies",
+      "marks": "1–3",
+      "looksLike": "Spot an anomalous result or estimate uncertainty from repeat readings.",
+      "tip": "Uncertainty is about half the range of the repeat readings."
+    },
+    {
+      "type": "Draw or complete a diagram",
+      "marks": "1–3",
+      "looksLike": "Ray diagrams, circuits, dot-and-cross diagrams or Punnett squares.",
+      "tip": "Use a ruler and a sharp pencil."
+    },
+    {
+      "type": "Evaluate a technology",
+      "marks": "4–6",
+      "looksLike": "Weigh up something like genetic modification or nuclear power.",
+      "tip": "Give advantages and disadvantages, then a conclusion."
+    }
+  ]
+}

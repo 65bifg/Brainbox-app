@@ -1,0 +1,56 @@
+{
+  "id": "bio-infection",
+  "subject": "Biology",
+  "boards": "all",
+  "name": "Biology: infection and response",
+  "cards": [
+    {
+      "front": "Four types of pathogen",
+      "back": "Bacteria, viruses, fungi and protists"
+    },
+    {
+      "front": "How do bacteria make us ill?",
+      "back": "They reproduce rapidly and may release toxins"
+    },
+    {
+      "front": "How do viruses make us ill?",
+      "back": "They reproduce inside cells, damaging them"
+    },
+    {
+      "front": "Example of a viral disease",
+      "back": "Measles, HIV or tobacco mosaic virus"
+    },
+    {
+      "front": "Example of a bacterial disease",
+      "back": "Salmonella food poisoning or gonorrhoea"
+    },
+    {
+      "front": "What causes malaria?",
+      "back": "A protist, spread by mosquitoes"
+    },
+    {
+      "front": "Three things white blood cells do",
+      "back": "Engulf pathogens (phagocytosis), make antibodies, make antitoxins"
+    },
+    {
+      "front": "How do vaccines work?",
+      "back": "Dead or inactive pathogens trigger antibodies and memory cells"
+    },
+    {
+      "front": "Why can antibiotics not treat viral infections?",
+      "back": "Antibiotics kill bacteria; viruses live inside our cells"
+    },
+    {
+      "front": "Antibiotic resistance",
+      "back": "Bacteria evolve so an antibiotic no longer kills them, e.g. MRSA"
+    },
+    {
+      "front": "What do painkillers do?",
+      "back": "Relieve symptoms but do not kill pathogens"
+    },
+    {
+      "front": "Stages of testing a new drug",
+      "back": "Lab tests on cells, tissues and animals, then clinical trials on people"
+    }
+  ]
+}

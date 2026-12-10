@@ -1,0 +1,56 @@
+{
+  "id": "chem-quant",
+  "subject": "Chemistry",
+  "boards": "all",
+  "name": "Chemistry: amounts and rates",
+  "cards": [
+    {
+      "front": "Relative formula mass of CO₂",
+      "back": "44 (12 + 16 + 16)"
+    },
+    {
+      "front": "Moles from mass",
+      "back": "moles = mass ÷ Mr"
+    },
+    {
+      "front": "Avogadro constant",
+      "back": "6.02 × 10²³ per mole"
+    },
+    {
+      "front": "Concentration in g/dm³",
+      "back": "mass (g) ÷ volume (dm³)"
+    },
+    {
+      "front": "Convert cm³ to dm³",
+      "back": "Divide by 1000"
+    },
+    {
+      "front": "Conservation of mass",
+      "back": "Total mass of products equals total mass of reactants"
+    },
+    {
+      "front": "Mean rate of reaction",
+      "back": "Amount of reactant used or product made ÷ time"
+    },
+    {
+      "front": "Four factors that change rate",
+      "back": "Temperature, concentration (or pressure for gases), surface area, catalyst"
+    },
+    {
+      "front": "How does a catalyst work?",
+      "back": "Gives a different pathway with a lower activation energy"
+    },
+    {
+      "front": "Collision theory",
+      "back": "Particles must collide with at least the activation energy to react"
+    },
+    {
+      "front": "Why does heating speed up a reaction?",
+      "back": "Particles move faster, so collide more often and more have enough energy"
+    },
+    {
+      "front": "Percentage yield",
+      "back": "actual yield ÷ theoretical yield × 100"
+    }
+  ]
+}

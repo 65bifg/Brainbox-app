@@ -1,0 +1,52 @@
+{
+  "id": "jekyll",
+  "subject": "English Literature",
+  "boards": "all",
+  "name": "Jekyll and Hyde: plot and context",
+  "cards": [
+    {
+      "front": "When was Strange Case of Dr Jekyll and Mr Hyde published?",
+      "back": "1886"
+    },
+    {
+      "front": "Who wrote it?",
+      "back": "Robert Louis Stevenson"
+    },
+    {
+      "front": "Whose viewpoint do we mostly follow?",
+      "back": "Mr Utterson, a lawyer"
+    },
+    {
+      "front": "What is the first violent act by Hyde we hear about?",
+      "back": "Trampling a young girl"
+    },
+    {
+      "front": "Whom does Hyde murder?",
+      "back": "Sir Danvers Carew, an MP"
+    },
+    {
+      "front": "Who dies of shock after seeing Hyde transform?",
+      "back": "Dr Lanyon"
+    },
+    {
+      "front": "How does Jekyll become Hyde?",
+      "back": "By drinking a potion he made"
+    },
+    {
+      "front": "Why can Jekyll not change back at the end?",
+      "back": "New supplies of the salt do not work; the first batch was impure"
+    },
+    {
+      "front": "What is the final chapter?",
+      "back": "Henry Jekyll’s full statement of the case"
+    },
+    {
+      "front": "Key theme",
+      "back": "The duality of human nature: good and evil in one person"
+    },
+    {
+      "front": "Victorian context",
+      "back": "Respectability and hidden sin, plus worries raised by Darwin’s ideas on evolution"
+    }
+  ]
+}

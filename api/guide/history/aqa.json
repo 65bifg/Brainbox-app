@@ -1,0 +1,87 @@
+{
+  "subject": "History",
+  "board": "AQA",
+  "papers": "Paper 1 (Understanding the modern world) and Paper 2 (Shaping the nation): 2h and 84 marks each, including 4 SPaG marks.",
+  "common": [
+    {
+      "type": "Describe two (period study)",
+      "marks": "4",
+      "looksLike": "Describe two problems or features of…",
+      "tip": "Two points, each with a supporting detail."
+    },
+    {
+      "type": "In what ways / explain significance / explain what was important",
+      "marks": "8",
+      "looksLike": "Explain a change, its effects or why it mattered.",
+      "tip": "Two developed paragraphs with precise facts."
+    },
+    {
+      "type": "Write an account",
+      "marks": "8",
+      "looksLike": "Write an account of how an event led to a crisis or change.",
+      "tip": "Tell it in order and link each step: \"this led to…\"."
+    },
+    {
+      "type": "How useful are Sources B and C",
+      "marks": "12",
+      "looksLike": "Judge two sources for an enquiry (wider world depth study).",
+      "tip": "Use content, provenance and your own knowledge for each source."
+    },
+    {
+      "type": "How far do you agree (wider world depth)",
+      "marks": "16 + 4 SPaG",
+      "looksLike": "Judge a statement about the conflict.",
+      "tip": "Argue both sides, then give a conclusion that weighs them."
+    },
+    {
+      "type": "Factors essay (thematic study)",
+      "marks": "16 + 4 SPaG",
+      "looksLike": "Has X been the main factor in…? Refer to X and other factors.",
+      "tip": "Use examples from across the whole time period."
+    }
+  ],
+  "lessCommon": [
+    {
+      "type": "Interpretations (period study)",
+      "marks": "4, 4 and 8",
+      "looksLike": "How do the interpretations differ, why might they differ, and which is more convincing?",
+      "tip": "Use the authors’ viewpoint and what they knew to explain the difference."
+    },
+    {
+      "type": "Which was more important (period study)",
+      "marks": "12",
+      "looksLike": "Two bullet points; explain which mattered more.",
+      "tip": "Explain both, then judge and say why."
+    },
+    {
+      "type": "Source inference with knowledge",
+      "marks": "4",
+      "looksLike": "How do you know? Use Source A and your contextual knowledge.",
+      "tip": "Pick a detail in the source and link it to a fact you know."
+    },
+    {
+      "type": "Explain two similarities (thematic study)",
+      "marks": "8",
+      "looksLike": "Explain two ways in which X and Y were similar.",
+      "tip": "Each paragraph needs evidence from both periods."
+    },
+    {
+      "type": "How useful is Source A (thematic study)",
+      "marks": "8",
+      "looksLike": "Judge a single source for an enquiry.",
+      "tip": "Comment on provenance, not just content."
+    },
+    {
+      "type": "How convincing is Interpretation A (British depth)",
+      "marks": "8",
+      "looksLike": "Test an interpretation against your knowledge.",
+      "tip": "Agree and challenge with specific facts."
+    },
+    {
+      "type": "Historic environment (British depth)",
+      "marks": "16",
+      "looksLike": "How far does a study of the named site support this statement?",
+      "tip": "Use detailed knowledge of the site. No SPaG marks here."
+    }
+  ]
+}
